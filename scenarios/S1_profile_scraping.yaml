@@ -1,0 +1,24 @@
+id: S1
+title: Profile enumeration and scraping
+author: internal (S. E. Yagmur)
+role: tuning
+actor: Outsider with one ordinary, e-mail-verified account who joined one large family (or a member of a large family running a script)
+preconditions:
+  - Valid account, member of at least one family
+  - A modified client or script using the account's session
+behaviour:
+  events:
+    - {type: profile_view, target: family_member, rate: "visits every reachable member profile, then their families"}
+    - {type: wall_view, target: family_member, rate: "one wall view per profile, all pages"}
+    - {type: family_view, target: other_family, rate: "follows every family link reachable from members"}
+    - {type: search_query, target: stranger, rate: "sequential username prefixes (a, aa, ab, ...)"}
+  timing: Continuous bursts with near-constant inter-event gaps (machine-like), mostly in one sitting
+  cover_activity: None at low intensity is assumed absent; at all intensities the account writes almost nothing
+intensities:
+  low: 30 distinct profiles per hour for 2 hours
+  medium: 150 distinct profiles per hour for 3 hours
+  high: 600 distinct profiles per hour for 6 hours
+duration: 2-6 hours, once
+harm: Bulk collection of family photos, names and relationships of members (privacy breach, stalking material)
+expected_feature_families: [fan_out, read_write_ratio, inter_event_timing, volume_rates, peer_deviation]
+label_unit: user_window

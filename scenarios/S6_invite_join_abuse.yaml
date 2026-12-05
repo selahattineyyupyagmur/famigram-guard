@@ -1,0 +1,22 @@
+id: S6
+title: Invite / join abuse
+author: internal (S. E. Yagmur)
+role: tuning
+actor: Outsider trying to get into many families, or a member mass-inviting strangers
+preconditions:
+  - Valid account; family codes can be guessed or collected
+behaviour:
+  events:
+    - {type: family_join_request, target: other_family, rate: "join requests to many families it has no tie to"}
+    - {type: family_view, target: other_family, rate: "looks up many family codes"}
+    - {type: family_invite_send, target: stranger, rate: "invites to accounts that share no family (member variant)"}
+  timing: Sequential, regular gaps
+  cover_activity: Little or none
+intensities:
+  low: 5 join requests in 1 day
+  medium: 25 join requests or invites in 2 hours
+  high: 100 join requests or invites in 2 hours
+duration: hours to 1 day
+harm: Strangers entering private family spaces; annoyance for family admins
+expected_feature_families: [fan_out, volume_rates, peer_deviation, inter_event_timing]
+label_unit: user_window

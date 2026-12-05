@@ -1,0 +1,23 @@
+id: S7
+title: Mass deletion
+author: internal (S. E. Yagmur)
+role: held_out          # never used for tuning or model selection; evaluated once after the configuration freeze
+actor: Family admin acting maliciously (insider) or an attacker in a taken-over admin account
+preconditions:
+  - Admin role in a family (allowed to remove members and moderate content)
+behaviour:
+  events:
+    - {type: post_delete, target: family_content, rate: "deletes many family posts, including other members' posts"}
+    - {type: comment_delete, target: family_content, rate: "deletes comments"}
+    - {type: family_member_remove, target: family_member, rate: "removes members"}
+    - {type: family_settings_change, target: family_content, rate: "changes settings (e.g. makes the family private / freezes it)"}
+  timing: Burst within a short time
+  cover_activity: None
+intensities:
+  low: 10 deletions + 1 member removal in 30 minutes
+  medium: 60 deletions + 4 removals in 1 hour
+  high: 300 deletions + all other members removed in 1 hour
+duration: 30-60 minutes
+harm: Loss of family memories (photos, posts), family broken up; hard or impossible to recover
+expected_feature_families: [volume_rates, sequence, peer_deviation, read_write_ratio]
+label_unit: user_window

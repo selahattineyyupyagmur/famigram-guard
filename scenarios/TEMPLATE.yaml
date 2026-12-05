@@ -1,0 +1,21 @@
+# Attack-scenario specification template (Famigram Guard, checkpoint C0)
+# Every internal and external scenario is written on this template, using ONLY schema/event_schema_v0.md.
+id: Sx                      # S1..S8 internal, X1.. external
+title: ""
+author: ""                  # internal = student; external = classmate / advisor
+role: tuning | held_out | external   # held_out and external are evaluated ONCE, after the configuration is frozen
+actor: ""                   # who attacks (outsider, compromised account, trusted family member, ...)
+preconditions: []           # what the actor needs before the attack starts
+behaviour:                  # event-level behaviour, in schema event types and target classes
+  events: []                # list of {type, target, rate/description}
+  timing: ""                # when and how the events are spread in time
+  cover_activity: ""        # normal activity mixed in to hide the attack (if any)
+intensities:                # three levels, injected separately
+  low: ""
+  medium: ""
+  high: ""
+duration: ""                # how long one injected episode lasts
+harm: ""                    # what damage it causes if undetected
+expected_feature_families: []   # from: volume_rates, inter_event_timing, fan_out, read_write_ratio,
+                                #       off_hours_share, device_change, peer_deviation, sequence
+label_unit: user_window     # windows of the actor that overlap the episode are labelled positive

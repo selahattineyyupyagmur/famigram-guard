@@ -1,0 +1,26 @@
+id: S2
+title: Account takeover
+author: internal (S. E. Yagmur)
+role: tuning
+actor: Outsider who obtained a member's password (phishing or reuse); the victim has no 2FA
+preconditions:
+  - Victim account with normal history of at least 2 weeks
+  - Attacker signs in from a new device and usually a new region
+behaviour:
+  events:
+    - {type: session_start, target: self, rate: "sign-in from a new device"}
+    - {type: device_new, target: self, rate: "1"}
+    - {type: signin_region_change, target: self, rate: "1 (medium/high intensity)"}
+    - {type: profile_view, target: family_member, rate: "browses all family members"}
+    - {type: dm_send, target: family_member, rate: "messages to many family members it never wrote to before (e.g. money request)"}
+    - {type: family_invite_send, target: stranger, rate: "invites outside accounts (high intensity)"}
+  timing: Activity at hours the victim is normally inactive; the victim's own device continues its usual pattern
+  cover_activity: Victim's normal activity continues in parallel on the old device
+intensities:
+  low: New device, same region, 5 DMs to 3 members it rarely writes to
+  medium: New device and region, 20 DMs to 8 members, browsing all members
+  high: New device and region, 60 DMs to all members, 10 invites to strangers, settings changes
+duration: 1-3 hours, once
+harm: Impersonation inside the trusted family circle, fraud, data exposure, letting outsiders into the family
+expected_feature_families: [device_change, off_hours_share, fan_out, sequence, peer_deviation]
+label_unit: user_window

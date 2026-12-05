@@ -1,0 +1,23 @@
+id: S3
+title: Spam burst
+author: internal (S. E. Yagmur)
+role: tuning
+actor: Newly created (but e-mail-verified) account that joined several families, or a compromised account
+preconditions:
+  - Member of 1-15 families (the platform limit is 15)
+behaviour:
+  events:
+    - {type: post_create, target: family_content, rate: "same kind of post to every family it belongs to"}
+    - {type: comment_create, target: family_content, rate: "comments on many recent posts"}
+    - {type: upload_finalize, target: self, rate: "one upload per post"}
+    - {type: reaction_set, target: family_content, rate: "mass reactions to raise visibility"}
+  timing: High rate with regular gaps
+  cover_activity: None
+intensities:
+  low: 10 posts + 20 comments in 1 hour across 2 families
+  medium: 40 posts + 100 comments in 1 hour across 5 families
+  high: 150 posts + 400 comments in 2 hours across 15 families (until server quotas stop it)
+duration: 1-2 hours
+harm: Flooding family feeds, scam links, storage and cost abuse
+expected_feature_families: [volume_rates, fan_out, inter_event_timing, peer_deviation]
+label_unit: user_window

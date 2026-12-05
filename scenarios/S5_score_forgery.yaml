@@ -1,0 +1,21 @@
+id: S5
+title: Game-score forgery with a modified client
+author: internal (S. E. Yagmur)
+role: tuning
+actor: Member using a modified client or script to write game scores directly
+preconditions:
+  - Valid account; a modified client or a script using the account session
+behaviour:
+  events:
+    - {type: game_score_write, target: self, rate: "score writes with no matching play time"}
+    - {type: active_ping, target: self, rate: "missing or too few for the claimed play"}
+  timing: Several score writes within seconds; impossible sequences (high scores without preceding sessions)
+  cover_activity: Some genuine games played
+intensities:
+  low: 3 forged scores in a day, each plausible-looking
+  medium: 15 forged scores across 5 games in an hour
+  high: 60 forged scores across all record games in 10 minutes
+duration: minutes to 1 day
+harm: Unfair leaderboards in family and world rankings; loss of trust in games
+expected_feature_families: [volume_rates, inter_event_timing, sequence, read_write_ratio]
+label_unit: user_window

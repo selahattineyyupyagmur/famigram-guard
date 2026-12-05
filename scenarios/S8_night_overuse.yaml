@@ -1,0 +1,22 @@
+id: S8
+title: Night-time overuse (wellbeing, not an attack)
+author: internal (S. E. Yagmur)
+role: tuning
+actor: Ordinary member (since 3 Dec 2026 all users are 18+, typically a young adult) whose use drifts to long night sessions
+preconditions:
+  - Normal daytime usage history of at least 2 weeks
+behaviour:
+  events:
+    - {type: active_ping, target: self, rate: "continuous pings between 00:00 and 05:00 local time"}
+    - {type: game_room_join, target: family_content, rate: "repeated game sessions at night"}
+    - {type: reaction_set, target: family_content, rate: "passive scrolling-like reactions"}
+  timing: Gradual drift over days (not a single burst)
+  cover_activity: Daytime use continues
+intensities:
+  low: +1 hour of night use per night for 5 nights
+  medium: +3 hours per night for 7 nights
+  high: +5 hours per night for 10 nights
+duration: 5-10 nights
+harm: Sleep loss and wellbeing harm; response must be a private, non-punitive nudge only
+expected_feature_families: [off_hours_share, volume_rates, sequence]
+label_unit: user_window

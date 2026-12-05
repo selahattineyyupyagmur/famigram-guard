@@ -1,0 +1,24 @@
+id: S4
+title: DM harassment campaign
+author: internal (S. E. Yagmur)
+role: held_out          # never used for tuning or model selection; evaluated once after the configuration freeze
+actor: Trusted family member who turns abusive towards one or two relatives (insider threat)
+preconditions:
+  - Long-standing member of the same family as the victim(s)
+  - Normal history of occasional messages to the victim
+behaviour:
+  events:
+    - {type: dm_send, target: family_member, rate: "many messages to one or two specific members"}
+    - {type: profile_view, target: family_member, rate: "repeated visits to the victim's profile/wall"}
+    - {type: comment_create, target: family_content, rate: "comments under the victim's posts"}
+  timing: Concentrated on few targets, often late evening/night, persisting over several days
+  cover_activity: The actor's normal family activity continues (posts, reactions, games)
+intensities:
+  low: 15 messages/day to 1 victim for 3 days
+  medium: 40 messages/day to 1-2 victims for 5 days, nightly profile visits
+  high: 100 messages/day to 2 victims for 7 days, plus comments under every victim post
+duration: 3-7 days
+harm: Psychological harm inside the family; the victim may leave the platform; reports may come late
+expected_feature_families: [volume_rates, off_hours_share, peer_deviation, sequence]
+note: Fan-out is LOW here (concentration, not breadth) — a detector relying only on fan-out should miss it
+label_unit: user_window
