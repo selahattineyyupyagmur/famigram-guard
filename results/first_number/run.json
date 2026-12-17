@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-17 21:37:07 +0300",
+ "code_commit": "390cf52a213907a1fa17f815328aeb9087df73c6",
+ "uncommitted_code": false,
+ "command": [
+  "--seeds",
+  "0",
+  "--methods",
+  "b1",
+  "--out",
+  "results/first_number"
+ ],
+ "python": "3.13.14",
+ "numpy": "2.5.5",
+ "pandas": "3.1.2",
+ "sklearn": "1.10.0"
+}

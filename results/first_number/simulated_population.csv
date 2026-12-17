@@ -1,0 +1,2 @@
+setting,seed,users,families,normal_events,user_days,seconds,reads_per_user_day,post_create_per_user_day,comment_create_per_user_day,story_create_per_user_day,dm_send_per_user_day
+base,0,1705,200,2329270,67572,8.4,14.88,0.73,1.38,0.26,3.4
