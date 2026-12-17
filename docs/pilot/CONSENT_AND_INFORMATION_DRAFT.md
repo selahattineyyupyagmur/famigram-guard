@@ -1,7 +1,7 @@
 # Famigram-Pilot: information and consent text (DRAFT, 17 December 2026)
 
-**Status: draft, not in use.** Nobody has been asked for consent yet. The department has to say whether ethics approval
-is needed. Items in [square brackets] are filled in before use. Only adults (18+) can take part.
+**Status: NOT USED.** The pilot with real families was dropped on 17 December 2026 (`plans/SCOPE_AND_SCHEDULE_CHANGE.md`).
+Nobody was asked for consent and no data were collected. The text is kept as a draft for later work.
 
 ---
 

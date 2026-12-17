@@ -15,12 +15,12 @@ baselines and later the FCAD code) is kept here.
 | `scenarios/external/received/` | Eight external scenarios X1-X8 as received, with `PROVENANCE.md`; all held out | Frozen 17 Dec 2026 |
 | `schema/` | Telemetry event schema v0 — the only input scenario authors may use | Frozen with the scenarios |
 | `FREEZE.md` | SHA-256 of every frozen file | C0 |
-| `plans/` | C1 plan with drop order, plan for reporting held-out results; written before the code | 17 Dec 2026 |
+| `plans/` | C1 plan with drop order, plan for reporting held-out results (written before the code); `SCOPE_AND_SCHEDULE_CHANGE.md` has the current dates | 17 Dec 2026 |
 | `sim/` | Famigram-Sim: normal behaviour, injection of the six tuning scenarios; all assumptions in `sim/configs/assumptions.yaml` | Running |
 | `baselines/` | B1 static rules, B2 Isolation Forest and LOF | Running (B3, B4: C2) |
 | `experiments/`, `results/` | Development runs on weeks 5-6; `results/dev/SUMMARY.md` | Development numbers only |
 | `telemetry/` | Pseudonymised event record (HMAC ids, no content, 30-day expiry) with unit tests | Library only, not connected to any app |
-| `docs/` | Calibration, labelling rules, draft consent text for the pilot | Drafts |
+| `docs/` | Calibration, labelling rules, unused draft consent text (the pilot was dropped) | Drafts |
 | `evidence/` | Dated test summaries for Rounds 1 and 2 | 5 and 17 Dec 2026 |
 | `fcad/` | FCAD | Planned (C2) |
 
