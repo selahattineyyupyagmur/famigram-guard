@@ -8,7 +8,7 @@ is needed. Items in [square brackets] are filled in before use. Only adults (18+
 ## Türkçe metin (katılımcıya gösterilecek)
 
 **Araştırmanın adı:** Famigram Guard: aile sosyal ağlarında kötüye kullanımın içerik okunmadan fark edilmesi
-**Araştırmacı:** Selahattin Eyyüp Yağmur (lisans bitirme projesi) · **Danışman:** Rifat Kurban
+**Araştırmacı:** Selahattin Eyyüp Yağmur (lisans bitirme projesi) · **Danışman:** [ad soyad]
 **İletişim:** [e-posta] · **Etik kurul durumu:** [bölümün yanıtı / karar no]
 
 **Neden?** Bir hesabın ele geçirilmesi ya da toplu profil gezme gibi durumların, mesajlara ve fotoğraflara hiç bakmadan
@@ -51,7 +51,7 @@ Ad soyad: ____________ Tarih: ____________
 ## English version
 
 **Study:** Famigram Guard: noticing misuse in private family social networks without reading content
-**Researcher:** Selahattin Eyyüp Yağmur (undergraduate graduation project) · **Advisor:** Rifat Kurban
+**Researcher:** Selahattin Eyyüp Yağmur (undergraduate graduation project) · **Advisor:** [name]
 **Contact:** [e-mail] · **Ethics status:** [answer of the department / decision number]
 
 **Why?** I study whether events such as a stolen account or mass profile viewing can be noticed without looking at
