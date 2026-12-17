@@ -1,0 +1,24 @@
+id: S6
+title: "İçerik ve Hikaye Yaşam Döngüsünü Zorlayarak Geçici Yayılım / Spam Üretimi"
+author: "student"
+role: "held_out"
+actor: "Kısa ömürlü hikaye, gönderi ve yorum akışını kötüye kullanan kullanıcı"
+preconditions:
+  - "Aktörün paylaşım yapabildiği en az bir aile veya duvar alanının bulunması"
+behaviour:
+  events:
+    - { type: "upload_finalize", target: "self", rate: "Ardışık medya yüklemeleri" }
+    - { type: "story_create", target: "family_content", rate: "Kısa sürede çok sayıda hikaye oluşturma" }
+    - { type: "post_create", target: "family_content", rate: "Sık gönderi paylaşımı" }
+    - { type: "comment_create", target: "family_content", rate: "Farklı içeriklere hızlı yorum yağmuru" }
+    - { type: "story_delete", target: "self", rate: "Oluşturulan hikayelerin bir kısmının hızla silinmesi" }
+  timing: "Kısa aralıklarla (düşük inter-event timing) seri üretim ve kısmi silme"
+  cover_activity: "Standart family_view ve reaction_set"
+intensities:
+  low: "1 saat içinde 5-8 story_create/post_create ve 8-12 comment_create"
+  medium: "1 saat içinde 10-20 story_create/post_create, upload_finalize ve 15-30 comment_create"
+  high: "Kısa sürede 20+ içerik/yorum yazımı ve sık story_delete/upload_finalize döngüsü"
+duration: "30 dakika ile 6 saat arası"
+harm: "Aile akışının ve hikaye sırasının spam/gürültüyle dolması, önemli aile paylaşımlarının görünmez hale gelmesi"
+expected_feature_families: ["volume_rates", "inter_event_timing", "peer_deviation"]
+label_unit: "user_window"

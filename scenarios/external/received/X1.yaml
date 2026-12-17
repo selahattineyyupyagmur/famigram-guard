@@ -1,0 +1,24 @@
+id: S1
+title: "Aile İçi Sohbette Koordineli Suç veya Yasa Dışı Faaliyet Planlama"
+author: "student"
+role: "tuning"
+actor: "Güvenilen aile üyesi veya aile içi küçük bir alt grup"
+preconditions:
+  - "Aktörün en az bir aile grubunda üyeliğinin bulunması"
+  - "Hedef kişilerin aynı aile grubunda yer alması veya ortak aile üzerinden DM erişimine sahip olması"
+behaviour:
+  events:
+    - { type: "dm_room_create", target: "family_member", rate: "Kısa sürede 2-5 yeni özel oda açma" }
+    - { type: "dm_send", target: "family_member", rate: "Gece saatlerinde yoğun, kısa aralıklı mesaj trafiği" }
+    - { type: "dm_delete", target: "family_member", rate: "Gönderilen mesajların %40-%80'inin kısa süre içinde silinmesi" }
+    - { type: "upload_finalize", target: "self", rate: "Plan/konum/belge amaçlı ara sıra medya yükleme ve ardından upload_delete" }
+  timing: "Genellikle yerel saatlere göre gece geç saatlerde (off-hours) 30-120 dakikalık patlamalar halinde"
+  cover_activity: "Gündüz saatlerinde normal post_create, reaction_set ve game_room_join etkileşimleri"
+intensities:
+  low: "Günde 1 dm_room_create, 15-25 dm_send ve %30 civarı dm_delete"
+  medium: "Günde 2-3 dm_room_create, 40-80 dm_send, %50 üzeri dm_delete ve 1-2 upload_finalize/upload_delete döngüsü"
+  high: "Kısa pencerelerde 100+ dm_send, sık dm_delete ve gece saatlerine yığılmış yoğun iletişim"
+duration: "2 gün ile 2 hafta arasında değişen aralıklı veya ardışık oturumlar"
+harm: "Aile içi güven ortamı kullanılarak yasa dışı organizasyon, dolandırıcılık planı veya kanıt karartma (mesaj/medya silme) yapılması"
+expected_feature_families: ["volume_rates", "inter_event_timing", "off_hours_share", "sequence"]
+label_unit: "user_window"

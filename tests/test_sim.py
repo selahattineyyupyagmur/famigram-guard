@@ -4,6 +4,7 @@ from pathlib import Path
 
 import numpy as np
 import pytest
+import yaml
 
 from experiments.run_dev import DEV_END, TRAIN_END, prepare
 from sim import config
@@ -28,8 +29,9 @@ def count(e, name):
     return int((e.frame().type == T[name]).sum())
 
 
-def test_frozen_files_unchanged():
-    for line in (ROOT / "FREEZE.sha256").read_text().splitlines():
+@pytest.mark.parametrize("lst", ["FREEZE.sha256", "EXTERNAL.sha256"])
+def test_frozen_files_unchanged(lst):
+    for line in (ROOT / lst).read_text().splitlines():
         digest, name = line.split(maxsplit=1)
         assert hashlib.sha256((ROOT / name.strip().lstrip("*")).read_bytes()).hexdigest() == digest, name
 
@@ -39,6 +41,14 @@ def test_event_types_are_the_frozen_schema():
     assert [x for x in TYPES if f"`{x}`" not in text] == []
 
 
+def test_external_scenarios_use_only_schema_events():
+    for p in sorted((ROOT / "scenarios/external/received").glob("X*.yaml")):
+        doc = yaml.safe_load(p.read_text(encoding="utf-8"))
+        assert set(doc["intensities"]) == {"low", "medium", "high"}, p.name
+        for e in doc["behaviour"]["events"]:
+            assert e["type"] in T and e["target"] in G, (p.name, e)
+
+
 def test_same_seed_same_data_other_seed_other_data():
     cfg = config.load("quiet")
     a, b, c = simulate(cfg, 5).events, simulate(cfg, 5).events, simulate(cfg, 6).events
@@ -46,7 +56,7 @@ def test_same_seed_same_data_other_seed_other_data():
     assert len(a) != len(c)
 
 
-@pytest.mark.parametrize("s", HELD_OUT)
+@pytest.mark.parametrize("s", HELD_OUT + ["X1", "X8"])
 def test_held_out_scenarios_are_locked(run, s):
     with pytest.raises(HeldOutLocked):
         inject(run[0], [s], np.arange(10), 28, 41, 1, 0)

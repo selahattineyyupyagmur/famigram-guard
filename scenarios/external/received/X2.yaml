@@ -1,0 +1,25 @@
+id: S2
+title: "Ele Geçirilmiş Hesapla Aile Yapısını Sabote Etme ve Üyeleri Dışlama"
+author: "student"
+role: "held_out"
+actor: "Ele geçirilmiş hesap üzerinden hareket eden saldırgan (compromised account)"
+preconditions:
+  - "Hedef hesabın en az bir ailede founder veya admin rolüne sahip olması"
+  - "Saldırganın oturum bilgilerine erişmiş olması"
+behaviour:
+  events:
+    - { type: "device_new", target: "system", rate: "Saldırı başlangıcında yeni cihaz kaydı" }
+    - { type: "signin_region_change", target: "system", rate: "Önceki oturumlara göre farklı bölge/ülke sinyali" }
+    - { type: "family_role_change", target: "family_member", rate: "Yetki devri veya diğer yöneticilerin yetkisini düşürme" }
+    - { type: "family_member_remove", target: "family_member", rate: "Kısa sürede birden fazla aile üyesinin çıkarılması" }
+    - { type: "family_settings_change", target: "family_content", rate: "Aile görünürlük veya katılım ayarlarının değiştirilmesi" }
+  timing: "Oturum açıldıktan sonraki ilk 5-20 dakika içinde hızlı ardışık yazma işlemleri"
+  cover_activity: "Saldırı öncesi veya sonrasında düşük hacimli wall_view ve profile_view"
+intensities:
+  low: "Yeni cihaz/bölge ile 1 family_settings_change ve 1-2 family_member_remove"
+  medium: "Farklı cihaz/bölgeden 1 family_role_change, 4-8 family_member_remove ve ayar değişikliği"
+  high: "Kısa sürede 10+ family_member_remove, rol değişiklikleri ve hızlı yapısal müdahale"
+duration: "10 dakika ile 3 saat arası tek veya çift dalga"
+harm: "Aile grubunun dağıtılması, meşru aile üyelerinin erişiminin kesilmesi ve kalıcı grup yönetimi kaybı"
+expected_feature_families: ["device_change", "volume_rates", "inter_event_timing", "sequence"]
+label_unit: "user_window"

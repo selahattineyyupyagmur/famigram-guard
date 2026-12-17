@@ -1,0 +1,23 @@
+id: S5
+title: "Sessiz Gözetleme ve Veri Toplama (Yüksek Okuma / Düşük Yazma Keşfi)"
+author: "student"
+role: "tuning"
+actor: "Aile içindeki veya erişim alanı içindeki profilleri/duvarları pasif biçimde tarayan hesap"
+preconditions:
+  - "Aktörün en az bir aile üyeliğine veya görüntülenebilir duvar/profil erişimine sahip olması"
+behaviour:
+  events:
+    - { type: "profile_view", target: "family_member", rate: "Çok sayıda farklı üyeye yönelik sık profil görüntüleme" }
+    - { type: "wall_view", target: "family_member", rate: "Kişisel duvarların sistematik ve ardışık incelenmesi" }
+    - { type: "family_view", target: "family_content", rate: "Aile içerik alanlarının sık ziyaret edilmesi" }
+    - { type: "search_query", target: "self", rate: "Kısa aralıklarla tekrarlanan arama sorguları" }
+  timing: "Yazma (post_create, comment_create, dm_send) olmadan uzun süreli okuma ağırlıklı pencereler"
+  cover_activity: "Çok nadir reaction_set veya tekil dm_send"
+intensities:
+  low: "Pencere başına 15-25 okuma olayı, neredeyse sıfır içerik üretimi"
+  medium: "Pencere başına 30-60 okuma olayı ve çok sayıda farklı tgt profil/duvar hedefi"
+  high: "Pencere başına 60+ okuma olayı, yüksek fan-out ve belirgin read/write sapması"
+duration: "2 saat ile 3 gün arası"
+harm: "Aile üyelerinin mahremiyetinin zedelenmesi, kişisel duvar/profil bilgilerinin sistematik toplanması ve röntgenci/gözetleyici davranış"
+expected_feature_families: ["read_write_ratio", "fan_out", "peer_deviation", "volume_rates"]
+label_unit: "user_window"

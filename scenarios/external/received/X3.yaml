@@ -1,0 +1,23 @@
+id: S3
+title: "Oyun Skor Tablolarında Sahte Rekor ve Oda Manipülasyonu (Leaderboard Farming)"
+author: "student"
+role: "tuning"
+actor: "Rekor kırmaya veya skor manipülasyonuna odaklanan kötü niyetli oyuncu"
+preconditions:
+  - "Aktörün oyun modüllerine erişiminin bulunması"
+  - "İsteğe bağlı olarak aynı ailede veya arkadaş çevresinde danışıklı hesapların bulunması"
+behaviour:
+  events:
+    - { type: "game_room_create", target: "family_member", rate: "Kısa sürede çok sayıda özel oyun odası açıp kapatma" }
+    - { type: "game_room_join", target: "family_member", rate: "Aynı hedef kullanıcılarla tekrarlayan oda giriş-çıkışları" }
+    - { type: "game_score_write", target: "self", rate: "Normal oynanış süresine sığmayan sıklıkta yüksek skor yazımı" }
+  timing: "Dakikalar içinde yoğunlaşan kısa döngüler halinde"
+  cover_activity: "Arada normal active_ping, reaction_set ve family_view olayları"
+intensities:
+  low: "30 dakikada 8-12 game_score_write ve 3-4 game_room_create"
+  medium: "30 dakikada 20-35 game_score_write ve tekrarlı game_room_join/create döngüleri"
+  high: "Çok kısa aralıklarla 40+ game_score_write ve seri oda açma/katılma patlamaları"
+duration: "30 dakika ile 4 saat arası"
+harm: "Aile içi ve genel skor tablolarının güvenilirliğinin bozulması, rekabet adaletinin zedelenmesi ve meydan okuma sonuçlarının çarpıtılması"
+expected_feature_families: ["volume_rates", "inter_event_timing", "peer_deviation"]
+label_unit: "user_window"

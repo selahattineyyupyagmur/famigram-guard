@@ -1,0 +1,23 @@
+id: S4
+title: "Aile Davet ve Katılım İstekleriyle Hedefli Taciz / İstenmeyen Ağ Genişletme"
+author: "student"
+role: "held_out"
+actor: "Ağ sınırlarını zorlayan veya belirli kişileri/aileleri bunaltan kullanıcı"
+preconditions:
+  - "Aktörün davet gönderme veya katılma isteği iletme yetkisine sahip olması"
+  - "15 aile sınırına henüz ulaşmamış olması"
+behaviour:
+  events:
+    - { type: "family_invite_send", target: "stranger", rate: "Çok sayıda farklı tgt hedefine kısa sürede davet gönderme" }
+    - { type: "family_join_request", target: "other_family", rate: "Farklı ailelere ardışık katılım isteği gönderme" }
+    - { type: "profile_view", target: "stranger", rate: "Davet öncesi/sırasında profil tarama" }
+  timing: "Kısa zaman diliminde geniş hedef yelpazesine (yüksek fan-out) yayılan istekler"
+  cover_activity: "Normal wall_view ve post_create işlemleri"
+intensities:
+  low: "1 saat içinde 5-8 farklı hedefe family_invite_send veya family_join_request"
+  medium: "1 saat içinde 12-25 farklı hedefe istek ve eşlik eden profile_view artışı"
+  high: "Kısa sürede 25+ farklı tgt hedefine yoğun davet/istek gönderimi ve sık family_join_request"
+duration: "1 saat ile 24 saat arası"
+harm: "Kullanıcıların istenmeyen davetlerle bunaltılması, özel aile sınırlarının zorlanması ve spam/taciz algısı oluşması"
+expected_feature_families: ["fan_out", "volume_rates", "read_write_ratio"]
+label_unit: "user_window"

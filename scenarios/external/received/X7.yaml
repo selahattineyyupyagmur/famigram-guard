@@ -1,0 +1,23 @@
+id: S7
+title: "Karşılıklı Taciz / Husumet Sinyali: Engelleme ve Raporlama Dalgalanmaları"
+author: "student"
+role: "tuning"
+actor: "Aile veya ortak ağ içinde çatışma/taciz yaşayan ya da sistemi manipüle eden kullanıcı"
+preconditions:
+  - "Ortak ailede veya etkileşim geçmişinde diğer kullanıcıların bulunması"
+behaviour:
+  events:
+    - { type: "block_user", target: "family_member", rate: "Birden fazla kişiye veya aynı kişiye ardışık engelleme" }
+    - { type: "report_create", target: "family_content", rate: "Kısa sürede çok sayıda içerik/kullanıcı bildirimi" }
+    - { type: "dm_send", target: "family_member", rate: "Etkileşim/tartışma sonrası yoğun mesajlaşma" }
+    - { type: "comment_delete", target: "self", rate: "Kendi yorumlarını hızla geri çekme" }
+  timing: "Belirli bir tartışma veya çatışma penceresinde sıkışmış yoğun olaylar"
+  cover_activity: "Normal active_ping ve wall_view"
+intensities:
+  low: "24 saat içinde 2-3 report_create veya block_user"
+  medium: "Birkaç saat içinde 4-8 report_create/block_user ve artan dm_send/comment_delete"
+  high: "Kısa pencerede 8+ report_create/block_user ve yüksek etkileşim/silme hareketliliği"
+duration: "1 saat ile 2 gün arası"
+harm: "Aile içi sosyal gerilimin tırmanması, moderasyon/rapor kuyruğunun kötü niyetli veya husumet kaynaklı bildirimlerle şişmesi"
+expected_feature_families: ["volume_rates", "fan_out", "inter_event_timing"]
+label_unit: "user_window"

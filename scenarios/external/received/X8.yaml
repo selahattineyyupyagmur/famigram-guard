@@ -1,0 +1,23 @@
+id: S8
+title: "Aşırı Kullanım ve Kesintisiz Oturum Döngüsü (Compulsive Overuse)"
+author: "student"
+role: "held_out"
+actor: "Uygulamada kontrolsüz ve uzun süreli vakit geçiren kullanıcı"
+preconditions:
+  - "Aktörün aktif bir hesaba ve erişilebilir aile/oyun/akış içeriklerine sahip olması"
+behaviour:
+  events:
+    - { type: "active_ping", target: "self", rate: "Uzun saatler boyunca kesintisiz 30 dakikalık kalp atışları" }
+    - { type: "session_start", target: "self", rate: "Gece geç saatlerde sık oturum açma" }
+    - { type: "game_score_write", target: "self", rate: "Uzun süreli oyun seansları" }
+    - { type: "wall_view", target: "family_member", rate: "Sürekli akış ve duvar yenileme" }
+  timing: "Gün içine ve özellikle gece geç saatlere yayılan kesintisiz uzun pencereler"
+  cover_activity: "Normal reaction_set, comment_create ve dm_send etkileşimleri"
+intensities:
+  low: "Günde 5-6 saat kesintisiz kullanım ve gece saatlerinde 1-2 oturum"
+  medium: "Günde 7-9 saat kullanım, yüksek off_hours_share ve yoğun oyun/akış tüketimi"
+  high: "Günde 10+ saat neredeyse kesintisiz kullanım ve gece boyu süren oturumlar"
+duration: "1 gün ile 7 gün arası"
+harm: "Kullanıcıda aşırı kullanım/bağımlılık davranışı, uyku ve günlük rutin bozulması ve sağlıklı kullanım dengesinin kaybı"
+expected_feature_families: ["volume_rates", "off_hours_share", "peer_deviation"]
+label_unit: "user_window"

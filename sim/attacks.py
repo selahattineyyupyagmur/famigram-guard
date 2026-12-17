@@ -169,7 +169,7 @@ def inject(w, scenarios, users, first_day, last_day, per_cell, seed):
     Episodes lie between first_day and last_day (both included).
     """
     for s in scenarios:
-        if s in HELD_OUT:
+        if s not in TUNING:                              # S4, S7 and the external scenarios X1-X8
             raise HeldOutLocked(f"{s} is held out until the configuration freeze (checkpoint C3)")
     rng = np.random.default_rng([seed, 2])
     users = np.array(users)
