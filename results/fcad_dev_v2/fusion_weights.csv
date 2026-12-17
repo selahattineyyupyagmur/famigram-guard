@@ -1,0 +1,589 @@
+setting,window,method,evaluated_on,self,family,population,gru
+base,1h,FCAD,S1,0.0,0.0,0.4,0.6
+base,1h,FCAD,S2,0.0,0.1,0.1,0.8
+base,1h,FCAD,S3,0.0,0.1,0.1,0.8
+base,1h,FCAD,S5,0.0,0.1,0.1,0.8
+base,1h,FCAD,S6,0.0,0.0,0.3,0.7
+base,1h,FCAD,S8,0.0,0.1,0.1,0.8
+base,1h,FCAD,held-out and external,0.0,0.1,0.1,0.8
+base,1h,FCAD without family frame,S1,0.0,0.0,0.4,0.6
+base,1h,FCAD without family frame,S2,0.0,0.0,0.3,0.7
+base,1h,FCAD without family frame,S3,0.0,0.0,0.2,0.8
+base,1h,FCAD without family frame,S5,0.0,0.0,0.3,0.7
+base,1h,FCAD without family frame,S6,0.0,0.0,0.3,0.7
+base,1h,FCAD without family frame,S8,0.0,0.0,0.3,0.7
+base,1h,FCAD without family frame,held-out and external,0.0,0.0,0.3,0.7
+base,1h,FCAD without self frame,S1,0.0,0.0,0.4,0.6
+base,1h,FCAD without self frame,S2,0.0,0.1,0.1,0.8
+base,1h,FCAD without self frame,S3,0.0,0.1,0.1,0.8
+base,1h,FCAD without self frame,S5,0.0,0.1,0.1,0.8
+base,1h,FCAD without self frame,S6,0.0,0.0,0.3,0.7
+base,1h,FCAD without self frame,S8,0.0,0.1,0.1,0.8
+base,1h,FCAD without self frame,held-out and external,0.0,0.1,0.1,0.8
+base,1h,FCAD without population frame,S1,0.0,0.2,0.0,0.8
+base,1h,FCAD without population frame,S2,0.0,0.1,0.0,0.9
+base,1h,FCAD without population frame,S3,0.0,0.2,0.0,0.8
+base,1h,FCAD without population frame,S5,0.0,0.2,0.0,0.8
+base,1h,FCAD without population frame,S6,0.0,0.2,0.0,0.8
+base,1h,FCAD without population frame,S8,0.0,0.2,0.0,0.8
+base,1h,FCAD without population frame,held-out and external,0.0,0.2,0.0,0.8
+base,1h,FCAD without shrinkage,S1,0.0,0.0,0.4,0.6
+base,1h,FCAD without shrinkage,S2,0.0,0.1,0.0,0.9
+base,1h,FCAD without shrinkage,S3,0.0,0.1,0.0,0.9
+base,1h,FCAD without shrinkage,S5,0.0,0.0,0.3,0.7
+base,1h,FCAD without shrinkage,S6,0.0,0.0,0.3,0.7
+base,1h,FCAD without shrinkage,S8,0.0,0.0,0.3,0.7
+base,1h,FCAD without shrinkage,held-out and external,0.0,0.0,0.3,0.7
+base,1h,FCAD frames only (no GRU),S1,0.0,0.0,1.0,0.0
+base,1h,FCAD frames only (no GRU),S2,0.0,0.0,1.0,0.0
+base,1h,FCAD frames only (no GRU),S3,0.0,0.0,1.0,0.0
+base,1h,FCAD frames only (no GRU),S5,0.0,0.0,1.0,0.0
+base,1h,FCAD frames only (no GRU),S6,0.0,0.0,1.0,0.0
+base,1h,FCAD frames only (no GRU),S8,0.0,0.0,1.0,0.0
+base,1h,FCAD frames only (no GRU),held-out and external,0.0,0.0,1.0,0.0
+base,24h,FCAD,S1,0.4,0.0,0.4,0.2
+base,24h,FCAD,S2,0.2,0.0,0.2,0.6
+base,24h,FCAD,S3,0.2,0.0,0.2,0.6
+base,24h,FCAD,S5,0.2,0.0,0.2,0.6
+base,24h,FCAD,S6,0.2,0.0,0.2,0.6
+base,24h,FCAD,S8,0.2,0.0,0.2,0.6
+base,24h,FCAD,held-out and external,0.2,0.0,0.2,0.6
+base,24h,FCAD without family frame,S1,0.4,0.0,0.4,0.2
+base,24h,FCAD without family frame,S2,0.2,0.0,0.2,0.6
+base,24h,FCAD without family frame,S3,0.2,0.0,0.2,0.6
+base,24h,FCAD without family frame,S5,0.2,0.0,0.2,0.6
+base,24h,FCAD without family frame,S6,0.2,0.0,0.2,0.6
+base,24h,FCAD without family frame,S8,0.2,0.0,0.2,0.6
+base,24h,FCAD without family frame,held-out and external,0.2,0.0,0.2,0.6
+base,24h,FCAD without self frame,S1,0.0,0.0,0.4,0.6
+base,24h,FCAD without self frame,S2,0.0,0.1,0.2,0.7
+base,24h,FCAD without self frame,S3,0.0,0.1,0.1,0.8
+base,24h,FCAD without self frame,S5,0.0,0.1,0.2,0.7
+base,24h,FCAD without self frame,S6,0.0,0.0,0.3,0.7
+base,24h,FCAD without self frame,S8,0.0,0.1,0.2,0.7
+base,24h,FCAD without self frame,held-out and external,0.0,0.1,0.2,0.7
+base,24h,FCAD without population frame,S1,0.4,0.2,0.0,0.4
+base,24h,FCAD without population frame,S2,0.2,0.2,0.0,0.6
+base,24h,FCAD without population frame,S3,0.2,0.1,0.0,0.7
+base,24h,FCAD without population frame,S5,0.2,0.1,0.0,0.7
+base,24h,FCAD without population frame,S6,0.4,0.2,0.0,0.4
+base,24h,FCAD without population frame,S8,0.2,0.1,0.0,0.7
+base,24h,FCAD without population frame,held-out and external,0.2,0.1,0.0,0.7
+base,24h,FCAD without shrinkage,S1,0.4,0.0,0.4,0.2
+base,24h,FCAD without shrinkage,S2,0.2,0.0,0.2,0.6
+base,24h,FCAD without shrinkage,S3,0.2,0.0,0.2,0.6
+base,24h,FCAD without shrinkage,S5,0.2,0.0,0.2,0.6
+base,24h,FCAD without shrinkage,S6,0.2,0.0,0.2,0.6
+base,24h,FCAD without shrinkage,S8,0.2,0.0,0.2,0.6
+base,24h,FCAD without shrinkage,held-out and external,0.2,0.0,0.2,0.6
+base,24h,FCAD frames only (no GRU),S1,0.4,0.0,0.6,0.0
+base,24h,FCAD frames only (no GRU),S2,0.4,0.0,0.6,0.0
+base,24h,FCAD frames only (no GRU),S3,0.4,0.0,0.6,0.0
+base,24h,FCAD frames only (no GRU),S5,0.4,0.0,0.6,0.0
+base,24h,FCAD frames only (no GRU),S6,0.4,0.0,0.6,0.0
+base,24h,FCAD frames only (no GRU),S8,0.4,0.0,0.6,0.0
+base,24h,FCAD frames only (no GRU),held-out and external,0.4,0.0,0.6,0.0
+no_heartbeats,1h,FCAD,S1,0.0,0.0,0.3,0.7
+no_heartbeats,1h,FCAD,S2,0.0,0.0,0.3,0.7
+no_heartbeats,1h,FCAD,S3,0.0,0.1,0.1,0.8
+no_heartbeats,1h,FCAD,S5,0.0,0.0,0.3,0.7
+no_heartbeats,1h,FCAD,S6,0.0,0.0,0.3,0.7
+no_heartbeats,1h,FCAD,S8,0.0,0.0,0.3,0.7
+no_heartbeats,1h,FCAD,held-out and external,0.0,0.0,0.3,0.7
+no_heartbeats,1h,FCAD without family frame,S1,0.0,0.0,0.3,0.7
+no_heartbeats,1h,FCAD without family frame,S2,0.0,0.0,0.3,0.7
+no_heartbeats,1h,FCAD without family frame,S3,0.0,0.0,0.2,0.8
+no_heartbeats,1h,FCAD without family frame,S5,0.0,0.0,0.3,0.7
+no_heartbeats,1h,FCAD without family frame,S6,0.0,0.0,0.3,0.7
+no_heartbeats,1h,FCAD without family frame,S8,0.0,0.0,0.3,0.7
+no_heartbeats,1h,FCAD without family frame,held-out and external,0.0,0.0,0.3,0.7
+no_heartbeats,1h,FCAD without self frame,S1,0.0,0.0,0.3,0.7
+no_heartbeats,1h,FCAD without self frame,S2,0.0,0.0,0.3,0.7
+no_heartbeats,1h,FCAD without self frame,S3,0.0,0.1,0.1,0.8
+no_heartbeats,1h,FCAD without self frame,S5,0.0,0.0,0.3,0.7
+no_heartbeats,1h,FCAD without self frame,S6,0.0,0.0,0.3,0.7
+no_heartbeats,1h,FCAD without self frame,S8,0.0,0.0,0.3,0.7
+no_heartbeats,1h,FCAD without self frame,held-out and external,0.0,0.0,0.3,0.7
+no_heartbeats,1h,FCAD without population frame,S1,0.0,0.1,0.0,0.9
+no_heartbeats,1h,FCAD without population frame,S2,0.0,0.1,0.0,0.9
+no_heartbeats,1h,FCAD without population frame,S3,0.0,0.1,0.0,0.9
+no_heartbeats,1h,FCAD without population frame,S5,0.0,0.1,0.0,0.9
+no_heartbeats,1h,FCAD without population frame,S6,0.0,0.2,0.0,0.8
+no_heartbeats,1h,FCAD without population frame,S8,0.0,0.1,0.0,0.9
+no_heartbeats,1h,FCAD without population frame,held-out and external,0.0,0.1,0.0,0.9
+no_heartbeats,1h,FCAD without shrinkage,S1,0.0,0.0,0.3,0.7
+no_heartbeats,1h,FCAD without shrinkage,S2,0.0,0.0,0.3,0.7
+no_heartbeats,1h,FCAD without shrinkage,S3,0.0,0.1,0.1,0.8
+no_heartbeats,1h,FCAD without shrinkage,S5,0.0,0.0,0.3,0.7
+no_heartbeats,1h,FCAD without shrinkage,S6,0.0,0.0,0.3,0.7
+no_heartbeats,1h,FCAD without shrinkage,S8,0.0,0.0,0.3,0.7
+no_heartbeats,1h,FCAD without shrinkage,held-out and external,0.0,0.0,0.3,0.7
+no_heartbeats,1h,FCAD frames only (no GRU),S1,0.0,0.0,1.0,0.0
+no_heartbeats,1h,FCAD frames only (no GRU),S2,0.0,0.0,1.0,0.0
+no_heartbeats,1h,FCAD frames only (no GRU),S3,0.0,0.0,1.0,0.0
+no_heartbeats,1h,FCAD frames only (no GRU),S5,0.0,0.0,1.0,0.0
+no_heartbeats,1h,FCAD frames only (no GRU),S6,0.0,0.0,1.0,0.0
+no_heartbeats,1h,FCAD frames only (no GRU),S8,0.0,0.0,1.0,0.0
+no_heartbeats,1h,FCAD frames only (no GRU),held-out and external,0.0,0.0,1.0,0.0
+no_heartbeats,24h,FCAD,S1,0.4,0.0,0.5,0.1
+no_heartbeats,24h,FCAD,S2,0.2,0.0,0.2,0.6
+no_heartbeats,24h,FCAD,S3,0.2,0.0,0.2,0.6
+no_heartbeats,24h,FCAD,S5,0.2,0.0,0.3,0.5
+no_heartbeats,24h,FCAD,S6,0.2,0.0,0.3,0.5
+no_heartbeats,24h,FCAD,S8,0.2,0.0,0.2,0.6
+no_heartbeats,24h,FCAD,held-out and external,0.2,0.0,0.3,0.5
+no_heartbeats,24h,FCAD without family frame,S1,0.4,0.0,0.5,0.1
+no_heartbeats,24h,FCAD without family frame,S2,0.2,0.0,0.2,0.6
+no_heartbeats,24h,FCAD without family frame,S3,0.2,0.0,0.2,0.6
+no_heartbeats,24h,FCAD without family frame,S5,0.2,0.0,0.3,0.5
+no_heartbeats,24h,FCAD without family frame,S6,0.2,0.0,0.3,0.5
+no_heartbeats,24h,FCAD without family frame,S8,0.2,0.0,0.2,0.6
+no_heartbeats,24h,FCAD without family frame,held-out and external,0.2,0.0,0.3,0.5
+no_heartbeats,24h,FCAD without self frame,S1,0.0,0.0,0.4,0.6
+no_heartbeats,24h,FCAD without self frame,S2,0.0,0.0,0.4,0.6
+no_heartbeats,24h,FCAD without self frame,S3,0.0,0.0,0.2,0.8
+no_heartbeats,24h,FCAD without self frame,S5,0.0,0.0,0.4,0.6
+no_heartbeats,24h,FCAD without self frame,S6,0.0,0.0,0.4,0.6
+no_heartbeats,24h,FCAD without self frame,S8,0.0,0.0,0.4,0.6
+no_heartbeats,24h,FCAD without self frame,held-out and external,0.0,0.0,0.4,0.6
+no_heartbeats,24h,FCAD without population frame,S1,0.5,0.2,0.0,0.3
+no_heartbeats,24h,FCAD without population frame,S2,0.2,0.2,0.0,0.6
+no_heartbeats,24h,FCAD without population frame,S3,0.1,0.1,0.0,0.8
+no_heartbeats,24h,FCAD without population frame,S5,0.2,0.2,0.0,0.6
+no_heartbeats,24h,FCAD without population frame,S6,0.2,0.2,0.0,0.6
+no_heartbeats,24h,FCAD without population frame,S8,0.2,0.2,0.0,0.6
+no_heartbeats,24h,FCAD without population frame,held-out and external,0.2,0.2,0.0,0.6
+no_heartbeats,24h,FCAD without shrinkage,S1,0.4,0.0,0.5,0.1
+no_heartbeats,24h,FCAD without shrinkage,S2,0.2,0.0,0.2,0.6
+no_heartbeats,24h,FCAD without shrinkage,S3,0.2,0.0,0.2,0.6
+no_heartbeats,24h,FCAD without shrinkage,S5,0.2,0.0,0.3,0.5
+no_heartbeats,24h,FCAD without shrinkage,S6,0.2,0.0,0.3,0.5
+no_heartbeats,24h,FCAD without shrinkage,S8,0.2,0.0,0.2,0.6
+no_heartbeats,24h,FCAD without shrinkage,held-out and external,0.2,0.0,0.3,0.5
+no_heartbeats,24h,FCAD frames only (no GRU),S1,0.4,0.0,0.6,0.0
+no_heartbeats,24h,FCAD frames only (no GRU),S2,0.4,0.0,0.6,0.0
+no_heartbeats,24h,FCAD frames only (no GRU),S3,0.4,0.0,0.6,0.0
+no_heartbeats,24h,FCAD frames only (no GRU),S5,0.4,0.0,0.6,0.0
+no_heartbeats,24h,FCAD frames only (no GRU),S6,0.4,0.0,0.6,0.0
+no_heartbeats,24h,FCAD frames only (no GRU),S8,0.4,0.0,0.6,0.0
+no_heartbeats,24h,FCAD frames only (no GRU),held-out and external,0.4,0.0,0.6,0.0
+quiet,1h,FCAD,S1,0.0,0.0,0.3,0.7
+quiet,1h,FCAD,S2,0.0,0.0,0.2,0.8
+quiet,1h,FCAD,S3,0.0,0.1,0.1,0.8
+quiet,1h,FCAD,S5,0.0,0.0,0.3,0.7
+quiet,1h,FCAD,S6,0.0,0.0,0.4,0.6
+quiet,1h,FCAD,S8,0.0,0.0,0.3,0.7
+quiet,1h,FCAD,held-out and external,0.0,0.0,0.3,0.7
+quiet,1h,FCAD without family frame,S1,0.0,0.0,0.3,0.7
+quiet,1h,FCAD without family frame,S2,0.0,0.0,0.2,0.8
+quiet,1h,FCAD without family frame,S3,0.0,0.0,0.2,0.8
+quiet,1h,FCAD without family frame,S5,0.0,0.0,0.3,0.7
+quiet,1h,FCAD without family frame,S6,0.0,0.0,0.4,0.6
+quiet,1h,FCAD without family frame,S8,0.0,0.0,0.3,0.7
+quiet,1h,FCAD without family frame,held-out and external,0.0,0.0,0.3,0.7
+quiet,1h,FCAD without self frame,S1,0.0,0.0,0.3,0.7
+quiet,1h,FCAD without self frame,S2,0.0,0.0,0.2,0.8
+quiet,1h,FCAD without self frame,S3,0.0,0.1,0.1,0.8
+quiet,1h,FCAD without self frame,S5,0.0,0.0,0.3,0.7
+quiet,1h,FCAD without self frame,S6,0.0,0.0,0.4,0.6
+quiet,1h,FCAD without self frame,S8,0.0,0.0,0.3,0.7
+quiet,1h,FCAD without self frame,held-out and external,0.0,0.0,0.3,0.7
+quiet,1h,FCAD without population frame,S1,0.0,0.2,0.0,0.8
+quiet,1h,FCAD without population frame,S2,0.0,0.1,0.0,0.9
+quiet,1h,FCAD without population frame,S3,0.0,0.1,0.0,0.9
+quiet,1h,FCAD without population frame,S5,0.0,0.1,0.0,0.9
+quiet,1h,FCAD without population frame,S6,0.0,0.2,0.0,0.8
+quiet,1h,FCAD without population frame,S8,0.0,0.1,0.0,0.9
+quiet,1h,FCAD without population frame,held-out and external,0.0,0.1,0.0,0.9
+quiet,1h,FCAD without shrinkage,S1,0.0,0.0,0.3,0.7
+quiet,1h,FCAD without shrinkage,S2,0.0,0.0,0.2,0.8
+quiet,1h,FCAD without shrinkage,S3,0.0,0.1,0.1,0.8
+quiet,1h,FCAD without shrinkage,S5,0.0,0.0,0.3,0.7
+quiet,1h,FCAD without shrinkage,S6,0.0,0.0,0.4,0.6
+quiet,1h,FCAD without shrinkage,S8,0.0,0.0,0.3,0.7
+quiet,1h,FCAD without shrinkage,held-out and external,0.0,0.0,0.3,0.7
+quiet,1h,FCAD frames only (no GRU),S1,0.0,0.0,1.0,0.0
+quiet,1h,FCAD frames only (no GRU),S2,0.0,0.0,1.0,0.0
+quiet,1h,FCAD frames only (no GRU),S3,0.0,0.0,1.0,0.0
+quiet,1h,FCAD frames only (no GRU),S5,0.0,0.0,1.0,0.0
+quiet,1h,FCAD frames only (no GRU),S6,0.0,0.0,1.0,0.0
+quiet,1h,FCAD frames only (no GRU),S8,0.0,0.0,1.0,0.0
+quiet,1h,FCAD frames only (no GRU),held-out and external,0.0,0.0,1.0,0.0
+quiet,24h,FCAD,S1,0.2,0.0,0.3,0.5
+quiet,24h,FCAD,S2,0.2,0.0,0.2,0.6
+quiet,24h,FCAD,S3,0.2,0.0,0.2,0.6
+quiet,24h,FCAD,S5,0.2,0.0,0.3,0.5
+quiet,24h,FCAD,S6,0.2,0.0,0.3,0.5
+quiet,24h,FCAD,S8,0.2,0.0,0.3,0.5
+quiet,24h,FCAD,held-out and external,0.2,0.0,0.3,0.5
+quiet,24h,FCAD without family frame,S1,0.2,0.0,0.3,0.5
+quiet,24h,FCAD without family frame,S2,0.2,0.0,0.2,0.6
+quiet,24h,FCAD without family frame,S3,0.2,0.0,0.2,0.6
+quiet,24h,FCAD without family frame,S5,0.2,0.0,0.3,0.5
+quiet,24h,FCAD without family frame,S6,0.2,0.0,0.3,0.5
+quiet,24h,FCAD without family frame,S8,0.2,0.0,0.3,0.5
+quiet,24h,FCAD without family frame,held-out and external,0.2,0.0,0.3,0.5
+quiet,24h,FCAD without self frame,S1,0.0,0.0,0.5,0.5
+quiet,24h,FCAD without self frame,S2,0.0,0.0,0.3,0.7
+quiet,24h,FCAD without self frame,S3,0.0,0.0,0.2,0.8
+quiet,24h,FCAD without self frame,S5,0.0,0.0,0.3,0.7
+quiet,24h,FCAD without self frame,S6,0.0,0.0,0.3,0.7
+quiet,24h,FCAD without self frame,S8,0.0,0.0,0.3,0.7
+quiet,24h,FCAD without self frame,held-out and external,0.0,0.0,0.3,0.7
+quiet,24h,FCAD without population frame,S1,0.3,0.1,0.0,0.6
+quiet,24h,FCAD without population frame,S2,0.2,0.1,0.0,0.7
+quiet,24h,FCAD without population frame,S3,0.2,0.1,0.0,0.7
+quiet,24h,FCAD without population frame,S5,0.2,0.1,0.0,0.7
+quiet,24h,FCAD without population frame,S6,0.3,0.0,0.0,0.7
+quiet,24h,FCAD without population frame,S8,0.2,0.1,0.0,0.7
+quiet,24h,FCAD without population frame,held-out and external,0.2,0.1,0.0,0.7
+quiet,24h,FCAD without shrinkage,S1,0.2,0.0,0.3,0.5
+quiet,24h,FCAD without shrinkage,S2,0.2,0.0,0.2,0.6
+quiet,24h,FCAD without shrinkage,S3,0.2,0.0,0.2,0.6
+quiet,24h,FCAD without shrinkage,S5,0.2,0.0,0.3,0.5
+quiet,24h,FCAD without shrinkage,S6,0.2,0.0,0.3,0.5
+quiet,24h,FCAD without shrinkage,S8,0.2,0.0,0.3,0.5
+quiet,24h,FCAD without shrinkage,held-out and external,0.2,0.0,0.3,0.5
+quiet,24h,FCAD frames only (no GRU),S1,0.3,0.0,0.7,0.0
+quiet,24h,FCAD frames only (no GRU),S2,0.5,0.0,0.5,0.0
+quiet,24h,FCAD frames only (no GRU),S3,0.5,0.0,0.5,0.0
+quiet,24h,FCAD frames only (no GRU),S5,0.5,0.0,0.5,0.0
+quiet,24h,FCAD frames only (no GRU),S6,0.5,0.0,0.5,0.0
+quiet,24h,FCAD frames only (no GRU),S8,0.5,0.0,0.5,0.0
+quiet,24h,FCAD frames only (no GRU),held-out and external,0.5,0.0,0.5,0.0
+tester_week,1h,FCAD,S1,0.0,0.0,0.4,0.6
+tester_week,1h,FCAD,S2,0.0,0.1,0.0,0.9
+tester_week,1h,FCAD,S3,0.0,0.1,0.0,0.9
+tester_week,1h,FCAD,S5,0.0,0.1,0.1,0.8
+tester_week,1h,FCAD,S6,0.0,0.0,0.3,0.7
+tester_week,1h,FCAD,S8,0.0,0.1,0.1,0.8
+tester_week,1h,FCAD,held-out and external,0.0,0.1,0.1,0.8
+tester_week,1h,FCAD without family frame,S1,0.0,0.0,0.4,0.6
+tester_week,1h,FCAD without family frame,S2,0.0,0.0,0.2,0.8
+tester_week,1h,FCAD without family frame,S3,0.0,0.0,0.2,0.8
+tester_week,1h,FCAD without family frame,S5,0.0,0.0,0.3,0.7
+tester_week,1h,FCAD without family frame,S6,0.0,0.0,0.3,0.7
+tester_week,1h,FCAD without family frame,S8,0.0,0.0,0.2,0.8
+tester_week,1h,FCAD without family frame,held-out and external,0.0,0.0,0.3,0.7
+tester_week,1h,FCAD without self frame,S1,0.0,0.0,0.4,0.6
+tester_week,1h,FCAD without self frame,S2,0.0,0.1,0.0,0.9
+tester_week,1h,FCAD without self frame,S3,0.0,0.1,0.0,0.9
+tester_week,1h,FCAD without self frame,S5,0.0,0.1,0.1,0.8
+tester_week,1h,FCAD without self frame,S6,0.0,0.0,0.3,0.7
+tester_week,1h,FCAD without self frame,S8,0.0,0.1,0.1,0.8
+tester_week,1h,FCAD without self frame,held-out and external,0.0,0.1,0.1,0.8
+tester_week,1h,FCAD without population frame,S1,0.0,0.1,0.0,0.9
+tester_week,1h,FCAD without population frame,S2,0.0,0.1,0.0,0.9
+tester_week,1h,FCAD without population frame,S3,0.0,0.1,0.0,0.9
+tester_week,1h,FCAD without population frame,S5,0.0,0.1,0.0,0.9
+tester_week,1h,FCAD without population frame,S6,0.0,0.1,0.0,0.9
+tester_week,1h,FCAD without population frame,S8,0.0,0.1,0.0,0.9
+tester_week,1h,FCAD without population frame,held-out and external,0.0,0.1,0.0,0.9
+tester_week,1h,FCAD without shrinkage,S1,0.0,0.0,0.4,0.6
+tester_week,1h,FCAD without shrinkage,S2,0.0,0.1,0.0,0.9
+tester_week,1h,FCAD without shrinkage,S3,0.0,0.1,0.0,0.9
+tester_week,1h,FCAD without shrinkage,S5,0.0,0.1,0.0,0.9
+tester_week,1h,FCAD without shrinkage,S6,0.0,0.0,0.3,0.7
+tester_week,1h,FCAD without shrinkage,S8,0.0,0.1,0.0,0.9
+tester_week,1h,FCAD without shrinkage,held-out and external,0.0,0.1,0.0,0.9
+tester_week,1h,FCAD frames only (no GRU),S1,0.0,0.0,1.0,0.0
+tester_week,1h,FCAD frames only (no GRU),S2,0.0,0.0,1.0,0.0
+tester_week,1h,FCAD frames only (no GRU),S3,0.0,0.0,1.0,0.0
+tester_week,1h,FCAD frames only (no GRU),S5,0.0,0.0,1.0,0.0
+tester_week,1h,FCAD frames only (no GRU),S6,0.0,0.0,1.0,0.0
+tester_week,1h,FCAD frames only (no GRU),S8,0.0,0.0,1.0,0.0
+tester_week,1h,FCAD frames only (no GRU),held-out and external,0.0,0.0,1.0,0.0
+tester_week,24h,FCAD,S1,0.3,0.0,0.5,0.2
+tester_week,24h,FCAD,S2,0.2,0.0,0.3,0.5
+tester_week,24h,FCAD,S3,0.1,0.0,0.2,0.7
+tester_week,24h,FCAD,S5,0.2,0.0,0.3,0.5
+tester_week,24h,FCAD,S6,0.3,0.0,0.3,0.4
+tester_week,24h,FCAD,S8,0.2,0.0,0.3,0.5
+tester_week,24h,FCAD,held-out and external,0.2,0.0,0.3,0.5
+tester_week,24h,FCAD without family frame,S1,0.3,0.0,0.5,0.2
+tester_week,24h,FCAD without family frame,S2,0.2,0.0,0.3,0.5
+tester_week,24h,FCAD without family frame,S3,0.1,0.0,0.2,0.7
+tester_week,24h,FCAD without family frame,S5,0.2,0.0,0.3,0.5
+tester_week,24h,FCAD without family frame,S6,0.3,0.0,0.3,0.4
+tester_week,24h,FCAD without family frame,S8,0.2,0.0,0.3,0.5
+tester_week,24h,FCAD without family frame,held-out and external,0.2,0.0,0.3,0.5
+tester_week,24h,FCAD without self frame,S1,0.0,0.0,0.6,0.4
+tester_week,24h,FCAD without self frame,S2,0.0,0.0,0.2,0.8
+tester_week,24h,FCAD without self frame,S3,0.0,0.0,0.2,0.8
+tester_week,24h,FCAD without self frame,S5,0.0,0.0,0.2,0.8
+tester_week,24h,FCAD without self frame,S6,0.0,0.0,0.3,0.7
+tester_week,24h,FCAD without self frame,S8,0.0,0.0,0.2,0.8
+tester_week,24h,FCAD without self frame,held-out and external,0.0,0.0,0.2,0.8
+tester_week,24h,FCAD without population frame,S1,0.4,0.1,0.0,0.5
+tester_week,24h,FCAD without population frame,S2,0.3,0.2,0.0,0.5
+tester_week,24h,FCAD without population frame,S3,0.2,0.1,0.0,0.7
+tester_week,24h,FCAD without population frame,S5,0.4,0.1,0.0,0.5
+tester_week,24h,FCAD without population frame,S6,0.4,0.1,0.0,0.5
+tester_week,24h,FCAD without population frame,S8,0.4,0.1,0.0,0.5
+tester_week,24h,FCAD without population frame,held-out and external,0.4,0.1,0.0,0.5
+tester_week,24h,FCAD without shrinkage,S1,0.3,0.0,0.5,0.2
+tester_week,24h,FCAD without shrinkage,S2,0.2,0.0,0.3,0.5
+tester_week,24h,FCAD without shrinkage,S3,0.1,0.0,0.2,0.7
+tester_week,24h,FCAD without shrinkage,S5,0.2,0.0,0.3,0.5
+tester_week,24h,FCAD without shrinkage,S6,0.3,0.0,0.3,0.4
+tester_week,24h,FCAD without shrinkage,S8,0.2,0.0,0.3,0.5
+tester_week,24h,FCAD without shrinkage,held-out and external,0.2,0.0,0.3,0.5
+tester_week,24h,FCAD frames only (no GRU),S1,0.4,0.0,0.6,0.0
+tester_week,24h,FCAD frames only (no GRU),S2,0.4,0.0,0.6,0.0
+tester_week,24h,FCAD frames only (no GRU),S3,0.4,0.0,0.6,0.0
+tester_week,24h,FCAD frames only (no GRU),S5,0.4,0.0,0.6,0.0
+tester_week,24h,FCAD frames only (no GRU),S6,0.4,0.0,0.6,0.0
+tester_week,24h,FCAD frames only (no GRU),S8,0.4,0.0,0.6,0.0
+tester_week,24h,FCAD frames only (no GRU),held-out and external,0.4,0.0,0.6,0.0
+night_owls,1h,FCAD,S1,0.0,0.0,0.4,0.6
+night_owls,1h,FCAD,S2,0.0,0.1,0.1,0.8
+night_owls,1h,FCAD,S3,0.0,0.1,0.1,0.8
+night_owls,1h,FCAD,S5,0.0,0.1,0.1,0.8
+night_owls,1h,FCAD,S6,0.0,0.0,0.3,0.7
+night_owls,1h,FCAD,S8,0.0,0.1,0.1,0.8
+night_owls,1h,FCAD,held-out and external,0.0,0.1,0.1,0.8
+night_owls,1h,FCAD without family frame,S1,0.0,0.0,0.4,0.6
+night_owls,1h,FCAD without family frame,S2,0.0,0.0,0.3,0.7
+night_owls,1h,FCAD without family frame,S3,0.0,0.0,0.2,0.8
+night_owls,1h,FCAD without family frame,S5,0.0,0.0,0.3,0.7
+night_owls,1h,FCAD without family frame,S6,0.0,0.0,0.3,0.7
+night_owls,1h,FCAD without family frame,S8,0.0,0.0,0.3,0.7
+night_owls,1h,FCAD without family frame,held-out and external,0.0,0.0,0.3,0.7
+night_owls,1h,FCAD without self frame,S1,0.0,0.0,0.4,0.6
+night_owls,1h,FCAD without self frame,S2,0.0,0.1,0.1,0.8
+night_owls,1h,FCAD without self frame,S3,0.0,0.1,0.1,0.8
+night_owls,1h,FCAD without self frame,S5,0.0,0.1,0.1,0.8
+night_owls,1h,FCAD without self frame,S6,0.0,0.0,0.3,0.7
+night_owls,1h,FCAD without self frame,S8,0.0,0.1,0.1,0.8
+night_owls,1h,FCAD without self frame,held-out and external,0.0,0.1,0.1,0.8
+night_owls,1h,FCAD without population frame,S1,0.0,0.2,0.0,0.8
+night_owls,1h,FCAD without population frame,S2,0.0,0.1,0.0,0.9
+night_owls,1h,FCAD without population frame,S3,0.0,0.2,0.0,0.8
+night_owls,1h,FCAD without population frame,S5,0.0,0.2,0.0,0.8
+night_owls,1h,FCAD without population frame,S6,0.0,0.2,0.0,0.8
+night_owls,1h,FCAD without population frame,S8,0.0,0.2,0.0,0.8
+night_owls,1h,FCAD without population frame,held-out and external,0.0,0.2,0.0,0.8
+night_owls,1h,FCAD without shrinkage,S1,0.0,0.0,0.4,0.6
+night_owls,1h,FCAD without shrinkage,S2,0.0,0.1,0.0,0.9
+night_owls,1h,FCAD without shrinkage,S3,0.0,0.1,0.1,0.8
+night_owls,1h,FCAD without shrinkage,S5,0.0,0.1,0.1,0.8
+night_owls,1h,FCAD without shrinkage,S6,0.0,0.0,0.3,0.7
+night_owls,1h,FCAD without shrinkage,S8,0.0,0.1,0.1,0.8
+night_owls,1h,FCAD without shrinkage,held-out and external,0.0,0.1,0.1,0.8
+night_owls,1h,FCAD frames only (no GRU),S1,0.0,0.0,1.0,0.0
+night_owls,1h,FCAD frames only (no GRU),S2,0.0,0.0,1.0,0.0
+night_owls,1h,FCAD frames only (no GRU),S3,0.0,0.0,1.0,0.0
+night_owls,1h,FCAD frames only (no GRU),S5,0.0,0.0,1.0,0.0
+night_owls,1h,FCAD frames only (no GRU),S6,0.0,0.0,1.0,0.0
+night_owls,1h,FCAD frames only (no GRU),S8,0.0,0.0,1.0,0.0
+night_owls,1h,FCAD frames only (no GRU),held-out and external,0.0,0.0,1.0,0.0
+night_owls,24h,FCAD,S1,0.4,0.0,0.4,0.2
+night_owls,24h,FCAD,S2,0.2,0.0,0.2,0.6
+night_owls,24h,FCAD,S3,0.2,0.0,0.2,0.6
+night_owls,24h,FCAD,S5,0.2,0.0,0.2,0.6
+night_owls,24h,FCAD,S6,0.2,0.0,0.2,0.6
+night_owls,24h,FCAD,S8,0.2,0.0,0.2,0.6
+night_owls,24h,FCAD,held-out and external,0.2,0.0,0.2,0.6
+night_owls,24h,FCAD without family frame,S1,0.4,0.0,0.4,0.2
+night_owls,24h,FCAD without family frame,S2,0.2,0.0,0.2,0.6
+night_owls,24h,FCAD without family frame,S3,0.2,0.0,0.2,0.6
+night_owls,24h,FCAD without family frame,S5,0.2,0.0,0.2,0.6
+night_owls,24h,FCAD without family frame,S6,0.2,0.0,0.2,0.6
+night_owls,24h,FCAD without family frame,S8,0.2,0.0,0.2,0.6
+night_owls,24h,FCAD without family frame,held-out and external,0.2,0.0,0.2,0.6
+night_owls,24h,FCAD without self frame,S1,0.0,0.0,0.4,0.6
+night_owls,24h,FCAD without self frame,S2,0.0,0.1,0.2,0.7
+night_owls,24h,FCAD without self frame,S3,0.0,0.0,0.2,0.8
+night_owls,24h,FCAD without self frame,S5,0.0,0.1,0.2,0.7
+night_owls,24h,FCAD without self frame,S6,0.0,0.0,0.3,0.7
+night_owls,24h,FCAD without self frame,S8,0.0,0.1,0.2,0.7
+night_owls,24h,FCAD without self frame,held-out and external,0.0,0.1,0.2,0.7
+night_owls,24h,FCAD without population frame,S1,0.4,0.1,0.0,0.5
+night_owls,24h,FCAD without population frame,S2,0.3,0.1,0.0,0.6
+night_owls,24h,FCAD without population frame,S3,0.2,0.1,0.0,0.7
+night_owls,24h,FCAD without population frame,S5,0.3,0.1,0.0,0.6
+night_owls,24h,FCAD without population frame,S6,0.3,0.1,0.0,0.6
+night_owls,24h,FCAD without population frame,S8,0.3,0.1,0.0,0.6
+night_owls,24h,FCAD without population frame,held-out and external,0.3,0.1,0.0,0.6
+night_owls,24h,FCAD without shrinkage,S1,0.4,0.0,0.4,0.2
+night_owls,24h,FCAD without shrinkage,S2,0.2,0.0,0.2,0.6
+night_owls,24h,FCAD without shrinkage,S3,0.2,0.0,0.2,0.6
+night_owls,24h,FCAD without shrinkage,S5,0.2,0.0,0.2,0.6
+night_owls,24h,FCAD without shrinkage,S6,0.2,0.0,0.2,0.6
+night_owls,24h,FCAD without shrinkage,S8,0.2,0.0,0.2,0.6
+night_owls,24h,FCAD without shrinkage,held-out and external,0.2,0.0,0.2,0.6
+night_owls,24h,FCAD frames only (no GRU),S1,0.5,0.0,0.5,0.0
+night_owls,24h,FCAD frames only (no GRU),S2,0.5,0.0,0.5,0.0
+night_owls,24h,FCAD frames only (no GRU),S3,0.4,0.0,0.6,0.0
+night_owls,24h,FCAD frames only (no GRU),S5,0.5,0.0,0.5,0.0
+night_owls,24h,FCAD frames only (no GRU),S6,0.5,0.0,0.5,0.0
+night_owls,24h,FCAD frames only (no GRU),S8,0.5,0.0,0.5,0.0
+night_owls,24h,FCAD frames only (no GRU),held-out and external,0.5,0.0,0.5,0.0
+unrelated_families,1h,FCAD,S1,0.0,0.0,0.3,0.7
+unrelated_families,1h,FCAD,S2,0.0,0.0,0.3,0.7
+unrelated_families,1h,FCAD,S3,0.0,0.1,0.1,0.8
+unrelated_families,1h,FCAD,S5,0.0,0.0,0.3,0.7
+unrelated_families,1h,FCAD,S6,0.0,0.0,0.4,0.6
+unrelated_families,1h,FCAD,S8,0.0,0.0,0.3,0.7
+unrelated_families,1h,FCAD,held-out and external,0.0,0.0,0.3,0.7
+unrelated_families,1h,FCAD without family frame,S1,0.0,0.0,0.3,0.7
+unrelated_families,1h,FCAD without family frame,S2,0.0,0.0,0.3,0.7
+unrelated_families,1h,FCAD without family frame,S3,0.0,0.0,0.2,0.8
+unrelated_families,1h,FCAD without family frame,S5,0.0,0.0,0.3,0.7
+unrelated_families,1h,FCAD without family frame,S6,0.0,0.0,0.4,0.6
+unrelated_families,1h,FCAD without family frame,S8,0.0,0.0,0.3,0.7
+unrelated_families,1h,FCAD without family frame,held-out and external,0.0,0.0,0.3,0.7
+unrelated_families,1h,FCAD without self frame,S1,0.0,0.0,0.3,0.7
+unrelated_families,1h,FCAD without self frame,S2,0.0,0.0,0.3,0.7
+unrelated_families,1h,FCAD without self frame,S3,0.0,0.1,0.1,0.8
+unrelated_families,1h,FCAD without self frame,S5,0.0,0.0,0.3,0.7
+unrelated_families,1h,FCAD without self frame,S6,0.0,0.0,0.4,0.6
+unrelated_families,1h,FCAD without self frame,S8,0.0,0.0,0.3,0.7
+unrelated_families,1h,FCAD without self frame,held-out and external,0.0,0.0,0.3,0.7
+unrelated_families,1h,FCAD without population frame,S1,0.0,0.2,0.0,0.8
+unrelated_families,1h,FCAD without population frame,S2,0.0,0.1,0.0,0.9
+unrelated_families,1h,FCAD without population frame,S3,0.0,0.2,0.0,0.8
+unrelated_families,1h,FCAD without population frame,S5,0.0,0.2,0.0,0.8
+unrelated_families,1h,FCAD without population frame,S6,0.0,0.2,0.0,0.8
+unrelated_families,1h,FCAD without population frame,S8,0.0,0.2,0.0,0.8
+unrelated_families,1h,FCAD without population frame,held-out and external,0.0,0.2,0.0,0.8
+unrelated_families,1h,FCAD without shrinkage,S1,0.0,0.0,0.3,0.7
+unrelated_families,1h,FCAD without shrinkage,S2,0.0,0.0,0.3,0.7
+unrelated_families,1h,FCAD without shrinkage,S3,0.0,0.1,0.0,0.9
+unrelated_families,1h,FCAD without shrinkage,S5,0.0,0.0,0.3,0.7
+unrelated_families,1h,FCAD without shrinkage,S6,0.0,0.0,0.4,0.6
+unrelated_families,1h,FCAD without shrinkage,S8,0.0,0.0,0.3,0.7
+unrelated_families,1h,FCAD without shrinkage,held-out and external,0.0,0.0,0.3,0.7
+unrelated_families,1h,FCAD frames only (no GRU),S1,0.0,0.0,1.0,0.0
+unrelated_families,1h,FCAD frames only (no GRU),S2,0.0,0.0,1.0,0.0
+unrelated_families,1h,FCAD frames only (no GRU),S3,0.0,0.0,1.0,0.0
+unrelated_families,1h,FCAD frames only (no GRU),S5,0.0,0.0,1.0,0.0
+unrelated_families,1h,FCAD frames only (no GRU),S6,0.0,0.0,1.0,0.0
+unrelated_families,1h,FCAD frames only (no GRU),S8,0.0,0.0,1.0,0.0
+unrelated_families,1h,FCAD frames only (no GRU),held-out and external,0.0,0.0,1.0,0.0
+unrelated_families,24h,FCAD,S1,0.3,0.0,0.5,0.2
+unrelated_families,24h,FCAD,S2,0.2,0.0,0.3,0.5
+unrelated_families,24h,FCAD,S3,0.1,0.0,0.3,0.6
+unrelated_families,24h,FCAD,S5,0.2,0.0,0.3,0.5
+unrelated_families,24h,FCAD,S6,0.2,0.0,0.3,0.5
+unrelated_families,24h,FCAD,S8,0.2,0.0,0.3,0.5
+unrelated_families,24h,FCAD,held-out and external,0.2,0.0,0.3,0.5
+unrelated_families,24h,FCAD without family frame,S1,0.3,0.0,0.5,0.2
+unrelated_families,24h,FCAD without family frame,S2,0.2,0.0,0.3,0.5
+unrelated_families,24h,FCAD without family frame,S3,0.1,0.0,0.3,0.6
+unrelated_families,24h,FCAD without family frame,S5,0.2,0.0,0.3,0.5
+unrelated_families,24h,FCAD without family frame,S6,0.2,0.0,0.3,0.5
+unrelated_families,24h,FCAD without family frame,S8,0.2,0.0,0.3,0.5
+unrelated_families,24h,FCAD without family frame,held-out and external,0.2,0.0,0.3,0.5
+unrelated_families,24h,FCAD without self frame,S1,0.0,0.0,0.5,0.5
+unrelated_families,24h,FCAD without self frame,S2,0.0,0.0,0.3,0.7
+unrelated_families,24h,FCAD without self frame,S3,0.0,0.0,0.3,0.7
+unrelated_families,24h,FCAD without self frame,S5,0.0,0.0,0.3,0.7
+unrelated_families,24h,FCAD without self frame,S6,0.0,0.0,0.3,0.7
+unrelated_families,24h,FCAD without self frame,S8,0.0,0.0,0.3,0.7
+unrelated_families,24h,FCAD without self frame,held-out and external,0.0,0.0,0.3,0.7
+unrelated_families,24h,FCAD without population frame,S1,0.3,0.2,0.0,0.5
+unrelated_families,24h,FCAD without population frame,S2,0.3,0.2,0.0,0.5
+unrelated_families,24h,FCAD without population frame,S3,0.1,0.2,0.0,0.7
+unrelated_families,24h,FCAD without population frame,S5,0.3,0.2,0.0,0.5
+unrelated_families,24h,FCAD without population frame,S6,0.3,0.2,0.0,0.5
+unrelated_families,24h,FCAD without population frame,S8,0.3,0.2,0.0,0.5
+unrelated_families,24h,FCAD without population frame,held-out and external,0.3,0.2,0.0,0.5
+unrelated_families,24h,FCAD without shrinkage,S1,0.3,0.0,0.5,0.2
+unrelated_families,24h,FCAD without shrinkage,S2,0.2,0.0,0.3,0.5
+unrelated_families,24h,FCAD without shrinkage,S3,0.1,0.0,0.3,0.6
+unrelated_families,24h,FCAD without shrinkage,S5,0.2,0.0,0.3,0.5
+unrelated_families,24h,FCAD without shrinkage,S6,0.2,0.0,0.3,0.5
+unrelated_families,24h,FCAD without shrinkage,S8,0.2,0.0,0.3,0.5
+unrelated_families,24h,FCAD without shrinkage,held-out and external,0.2,0.0,0.3,0.5
+unrelated_families,24h,FCAD frames only (no GRU),S1,0.4,0.0,0.6,0.0
+unrelated_families,24h,FCAD frames only (no GRU),S2,0.4,0.0,0.6,0.0
+unrelated_families,24h,FCAD frames only (no GRU),S3,0.4,0.1,0.5,0.0
+unrelated_families,24h,FCAD frames only (no GRU),S5,0.4,0.0,0.6,0.0
+unrelated_families,24h,FCAD frames only (no GRU),S6,0.4,0.0,0.6,0.0
+unrelated_families,24h,FCAD frames only (no GRU),S8,0.4,0.0,0.6,0.0
+unrelated_families,24h,FCAD frames only (no GRU),held-out and external,0.4,0.0,0.6,0.0
+busy,1h,FCAD,S1,0.0,0.0,0.2,0.8
+busy,1h,FCAD,S2,0.0,0.0,0.2,0.8
+busy,1h,FCAD,S3,0.0,0.0,0.2,0.8
+busy,1h,FCAD,S5,0.0,0.0,0.2,0.8
+busy,1h,FCAD,S6,0.0,0.0,0.3,0.7
+busy,1h,FCAD,S8,0.0,0.0,0.2,0.8
+busy,1h,FCAD,held-out and external,0.0,0.0,0.2,0.8
+busy,1h,FCAD without family frame,S1,0.0,0.0,0.2,0.8
+busy,1h,FCAD without family frame,S2,0.0,0.0,0.2,0.8
+busy,1h,FCAD without family frame,S3,0.0,0.0,0.2,0.8
+busy,1h,FCAD without family frame,S5,0.0,0.0,0.2,0.8
+busy,1h,FCAD without family frame,S6,0.0,0.0,0.3,0.7
+busy,1h,FCAD without family frame,S8,0.0,0.0,0.2,0.8
+busy,1h,FCAD without family frame,held-out and external,0.0,0.0,0.2,0.8
+busy,1h,FCAD without self frame,S1,0.0,0.0,0.2,0.8
+busy,1h,FCAD without self frame,S2,0.0,0.0,0.2,0.8
+busy,1h,FCAD without self frame,S3,0.0,0.0,0.2,0.8
+busy,1h,FCAD without self frame,S5,0.0,0.0,0.2,0.8
+busy,1h,FCAD without self frame,S6,0.0,0.0,0.3,0.7
+busy,1h,FCAD without self frame,S8,0.0,0.0,0.2,0.8
+busy,1h,FCAD without self frame,held-out and external,0.0,0.0,0.2,0.8
+busy,1h,FCAD without population frame,S1,0.0,0.1,0.0,0.9
+busy,1h,FCAD without population frame,S2,0.0,0.1,0.0,0.9
+busy,1h,FCAD without population frame,S3,0.0,0.1,0.0,0.9
+busy,1h,FCAD without population frame,S5,0.0,0.1,0.0,0.9
+busy,1h,FCAD without population frame,S6,0.0,0.2,0.0,0.8
+busy,1h,FCAD without population frame,S8,0.0,0.1,0.0,0.9
+busy,1h,FCAD without population frame,held-out and external,0.0,0.1,0.0,0.9
+busy,1h,FCAD without shrinkage,S1,0.0,0.0,0.2,0.8
+busy,1h,FCAD without shrinkage,S2,0.0,0.0,0.2,0.8
+busy,1h,FCAD without shrinkage,S3,0.0,0.0,0.2,0.8
+busy,1h,FCAD without shrinkage,S5,0.0,0.0,0.2,0.8
+busy,1h,FCAD without shrinkage,S6,0.0,0.0,0.3,0.7
+busy,1h,FCAD without shrinkage,S8,0.0,0.0,0.2,0.8
+busy,1h,FCAD without shrinkage,held-out and external,0.0,0.0,0.2,0.8
+busy,1h,FCAD frames only (no GRU),S1,0.0,0.0,1.0,0.0
+busy,1h,FCAD frames only (no GRU),S2,0.0,0.0,1.0,0.0
+busy,1h,FCAD frames only (no GRU),S3,0.0,0.0,1.0,0.0
+busy,1h,FCAD frames only (no GRU),S5,0.0,0.0,1.0,0.0
+busy,1h,FCAD frames only (no GRU),S6,0.0,0.0,1.0,0.0
+busy,1h,FCAD frames only (no GRU),S8,0.0,0.0,1.0,0.0
+busy,1h,FCAD frames only (no GRU),held-out and external,0.0,0.0,1.0,0.0
+busy,24h,FCAD,S1,0.2,0.0,0.5,0.3
+busy,24h,FCAD,S2,0.2,0.0,0.3,0.5
+busy,24h,FCAD,S3,0.2,0.0,0.3,0.5
+busy,24h,FCAD,S5,0.2,0.0,0.3,0.5
+busy,24h,FCAD,S6,0.2,0.0,0.3,0.5
+busy,24h,FCAD,S8,0.2,0.0,0.3,0.5
+busy,24h,FCAD,held-out and external,0.2,0.0,0.3,0.5
+busy,24h,FCAD without family frame,S1,0.2,0.0,0.5,0.3
+busy,24h,FCAD without family frame,S2,0.2,0.0,0.3,0.5
+busy,24h,FCAD without family frame,S3,0.2,0.0,0.3,0.5
+busy,24h,FCAD without family frame,S5,0.2,0.0,0.3,0.5
+busy,24h,FCAD without family frame,S6,0.2,0.0,0.3,0.5
+busy,24h,FCAD without family frame,S8,0.2,0.0,0.3,0.5
+busy,24h,FCAD without family frame,held-out and external,0.2,0.0,0.3,0.5
+busy,24h,FCAD without self frame,S1,0.0,0.0,0.5,0.5
+busy,24h,FCAD without self frame,S2,0.0,0.0,0.5,0.5
+busy,24h,FCAD without self frame,S3,0.0,0.0,0.4,0.6
+busy,24h,FCAD without self frame,S5,0.0,0.0,0.5,0.5
+busy,24h,FCAD without self frame,S6,0.0,0.0,0.5,0.5
+busy,24h,FCAD without self frame,S8,0.0,0.0,0.5,0.5
+busy,24h,FCAD without self frame,held-out and external,0.0,0.0,0.5,0.5
+busy,24h,FCAD without population frame,S1,0.3,0.3,0.0,0.4
+busy,24h,FCAD without population frame,S2,0.3,0.3,0.0,0.4
+busy,24h,FCAD without population frame,S3,0.3,0.2,0.0,0.5
+busy,24h,FCAD without population frame,S5,0.3,0.3,0.0,0.4
+busy,24h,FCAD without population frame,S6,0.3,0.3,0.0,0.4
+busy,24h,FCAD without population frame,S8,0.3,0.3,0.0,0.4
+busy,24h,FCAD without population frame,held-out and external,0.3,0.3,0.0,0.4
+busy,24h,FCAD without shrinkage,S1,0.2,0.0,0.5,0.3
+busy,24h,FCAD without shrinkage,S2,0.2,0.0,0.3,0.5
+busy,24h,FCAD without shrinkage,S3,0.2,0.0,0.3,0.5
+busy,24h,FCAD without shrinkage,S5,0.2,0.0,0.3,0.5
+busy,24h,FCAD without shrinkage,S6,0.2,0.0,0.3,0.5
+busy,24h,FCAD without shrinkage,S8,0.2,0.0,0.3,0.5
+busy,24h,FCAD without shrinkage,held-out and external,0.2,0.0,0.3,0.5
+busy,24h,FCAD frames only (no GRU),S1,0.3,0.0,0.7,0.0
+busy,24h,FCAD frames only (no GRU),S2,0.4,0.2,0.4,0.0
+busy,24h,FCAD frames only (no GRU),S3,0.3,0.0,0.7,0.0
+busy,24h,FCAD frames only (no GRU),S5,0.3,0.0,0.7,0.0
+busy,24h,FCAD frames only (no GRU),S6,0.3,0.0,0.7,0.0
+busy,24h,FCAD frames only (no GRU),S8,0.3,0.2,0.5,0.0
+busy,24h,FCAD frames only (no GRU),held-out and external,0.3,0.0,0.7,0.0
