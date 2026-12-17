@@ -30,3 +30,14 @@ FCAD keeps its own structure: no new feature, frame or rule is added because a s
 
 **Known imbalance that stays:** FCAD also chooses four fusion weights, so it has more freedom than the baselines. As a check, the result of
 FCAD with four equal weights is reported next to it.
+
+## Details added before the first run (17 December 2026)
+
+- Two configurations that differ only in a value that is not trained (top-g, half-life, K) share one trained model. This saves time
+  and does not change the number of configurations.
+- Not searched, for FCAD and B3 alike: 3 training epochs, batch size 128. B2 LOF keeps its limit of 20,000 training rows.
+- **Ablations of FCAD** use the hyper-parameters chosen for FCAD, only their fusion weights are chosen again. Because the first
+  development runs showed no benefit of the family frame, the version without it is also searched on its own (same 30 configurations).
+  So the family frame is compared with the strongest version without it.
+- The result with default settings is reported next to the tuned result.
+- A tie is won by the configuration that was drawn first.

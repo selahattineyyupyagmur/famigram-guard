@@ -48,11 +48,12 @@ class _Scaled:
 class IForest(_Scaled):
     name = "B2 Isolation Forest"
 
-    def __init__(self, trees=100):
-        self.trees = trees
+    def __init__(self, trees=100, rows=256, features=1.0):
+        self.trees, self.rows, self.features = trees, rows, features
 
     def fit(self, train, calib, seed):
-        self.m = IsolationForest(n_estimators=self.trees, random_state=seed, n_jobs=1).fit(self._fit_scale(train))
+        self.m = IsolationForest(n_estimators=self.trees, max_samples=self.rows, max_features=self.features,
+                                 random_state=seed, n_jobs=1).fit(self._fit_scale(train))
         return self
 
     def score(self, x):
