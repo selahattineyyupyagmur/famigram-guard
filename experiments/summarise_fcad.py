@@ -1,4 +1,5 @@
 """Writes results/fcad_dev/SUMMARY.md and components.csv. Run: python -m experiments.summarise_fcad"""
+import sys
 from pathlib import Path
 
 import numpy as np
@@ -8,7 +9,7 @@ from sklearn.metrics import average_precision_score
 from experiments.evaluate import BASELINES, VARIANTS, WINDOWS, load
 from sim.attacks import TUNING
 
-OUT = Path("results/fcad_dev")
+OUT = Path(sys.argv[1] if len(sys.argv) > 1 else "results/fcad_dev")
 T3 = 4.303                                               # Student t, 2 degrees of freedom, 95%
 
 
