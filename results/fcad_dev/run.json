@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-17 22:53:28 +0300",
+ "code_commit": "5dab6944997e5e96592d45ac94480b01d0aa6d7d",
+ "uncommitted_code": false,
+ "settings": [
+  "base",
+  "quiet",
+  "tester_week",
+  "night_owls",
+  "unrelated_families",
+  "busy"
+ ],
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "hyperparameters": {
+  "hidden": 32,
+  "lr": 0.001,
+  "half_life": 7.0,
+  "pseudo": 5.0,
+  "top_g": 9
+ }
+}
