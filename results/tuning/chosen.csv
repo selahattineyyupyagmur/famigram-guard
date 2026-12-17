@@ -1,0 +1,183 @@
+method,window,evaluated_on,configuration,self,family,population,gru
+B1 static rules,1h,S1,"{""percentile"": 99.9}",,,,
+B1 static rules,1h,S2,"{""percentile"": 99.9}",,,,
+B1 static rules,1h,S3,"{""percentile"": 99.9}",,,,
+B1 static rules,1h,S5,"{""percentile"": 99.9}",,,,
+B1 static rules,1h,S6,"{""percentile"": 99.9}",,,,
+B1 static rules,1h,S8,"{""percentile"": 99.9}",,,,
+B1 static rules,1h,held-out and external,"{""percentile"": 99.9}",,,,
+B2 Isolation Forest,1h,S1,"{""trees"": 100, ""rows"": 4096, ""features"": 1.0}",,,,
+B2 Isolation Forest,1h,S2,"{""trees"": 100, ""rows"": 4096, ""features"": 1.0}",,,,
+B2 Isolation Forest,1h,S3,"{""trees"": 100, ""rows"": 4096, ""features"": 1.0}",,,,
+B2 Isolation Forest,1h,S5,"{""trees"": 100, ""rows"": 4096, ""features"": 1.0}",,,,
+B2 Isolation Forest,1h,S6,"{""trees"": 100, ""rows"": 4096, ""features"": 1.0}",,,,
+B2 Isolation Forest,1h,S8,"{""trees"": 100, ""rows"": 4096, ""features"": 1.0}",,,,
+B2 Isolation Forest,1h,held-out and external,"{""trees"": 100, ""rows"": 4096, ""features"": 1.0}",,,,
+B2 LOF,1h,S1,"{""k"": 100}",,,,
+B2 LOF,1h,S2,"{""k"": 100}",,,,
+B2 LOF,1h,S3,"{""k"": 100}",,,,
+B2 LOF,1h,S5,"{""k"": 100}",,,,
+B2 LOF,1h,S6,"{""k"": 100}",,,,
+B2 LOF,1h,S8,"{""k"": 100}",,,,
+B2 LOF,1h,held-out and external,"{""k"": 100}",,,,
+B3 DeepLog,1h,S1,"{""hidden"": 32, ""layers"": 2, ""lr"": 0.0003, ""length"": 32, ""top_g"": 5}",,,,
+B3 DeepLog,1h,S2,"{""hidden"": 32, ""layers"": 2, ""lr"": 0.0003, ""length"": 32, ""top_g"": 5}",,,,
+B3 DeepLog,1h,S3,"{""hidden"": 32, ""layers"": 1, ""lr"": 0.001, ""length"": 32, ""top_g"": 15}",,,,
+B3 DeepLog,1h,S5,"{""hidden"": 32, ""layers"": 2, ""lr"": 0.001, ""length"": 16, ""top_g"": 5}",,,,
+B3 DeepLog,1h,S6,"{""hidden"": 32, ""layers"": 2, ""lr"": 0.0003, ""length"": 32, ""top_g"": 5}",,,,
+B3 DeepLog,1h,S8,"{""hidden"": 32, ""layers"": 2, ""lr"": 0.0003, ""length"": 32, ""top_g"": 5}",,,,
+B3 DeepLog,1h,held-out and external,"{""hidden"": 32, ""layers"": 2, ""lr"": 0.0003, ""length"": 32, ""top_g"": 5}",,,,
+B4 Tuor-style LSTM,1h,S1,"{""hidden"": 32, ""lr"": 0.001, ""epochs"": 6, ""batch"": 128}",,,,
+B4 Tuor-style LSTM,1h,S2,"{""hidden"": 32, ""lr"": 0.001, ""epochs"": 6, ""batch"": 128}",,,,
+B4 Tuor-style LSTM,1h,S3,"{""hidden"": 32, ""lr"": 0.001, ""epochs"": 6, ""batch"": 128}",,,,
+B4 Tuor-style LSTM,1h,S5,"{""hidden"": 32, ""lr"": 0.001, ""epochs"": 6, ""batch"": 128}",,,,
+B4 Tuor-style LSTM,1h,S6,"{""hidden"": 32, ""lr"": 0.001, ""epochs"": 6, ""batch"": 128}",,,,
+B4 Tuor-style LSTM,1h,S8,"{""hidden"": 32, ""lr"": 0.001, ""epochs"": 6, ""batch"": 128}",,,,
+B4 Tuor-style LSTM,1h,held-out and external,"{""hidden"": 32, ""lr"": 0.001, ""epochs"": 6, ""batch"": 128}",,,,
+FCAD,1h,S1,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.001, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 10.0}",0.0,0.0,0.2,0.8
+FCAD,1h,S2,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.001, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 10.0}",0.0,0.0,0.2,0.8
+FCAD,1h,S3,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.003, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 10.0}",0.0,0.0,0.2,0.8
+FCAD,1h,S5,"{""hidden"": 32, ""layers"": 2, ""lr"": 0.003, ""length"": 32, ""half_life"": 14.0, ""pseudo"": 2.0}",0.0,0.0,0.2,0.8
+FCAD,1h,S6,"{""hidden"": 32, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 2.0}",0.0,0.0,0.3,0.7
+FCAD,1h,S8,"{""hidden"": 32, ""layers"": 2, ""lr"": 0.003, ""length"": 32, ""half_life"": 14.0, ""pseudo"": 2.0}",0.0,0.0,0.2,0.8
+FCAD,1h,held-out and external,"{""hidden"": 32, ""layers"": 2, ""lr"": 0.003, ""length"": 32, ""half_life"": 14.0, ""pseudo"": 2.0}",0.0,0.0,0.2,0.8
+FCAD without family frame,1h,S1,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.001, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 10.0}",0.0,0.0,0.2,0.8
+FCAD without family frame,1h,S2,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.001, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 10.0}",0.0,0.0,0.2,0.8
+FCAD without family frame,1h,S3,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.003, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 10.0}",0.0,0.0,0.2,0.8
+FCAD without family frame,1h,S5,"{""hidden"": 32, ""layers"": 2, ""lr"": 0.003, ""length"": 32, ""half_life"": 14.0, ""pseudo"": 2.0}",0.0,0.0,0.2,0.8
+FCAD without family frame,1h,S6,"{""hidden"": 32, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 2.0}",0.0,0.0,0.3,0.7
+FCAD without family frame,1h,S8,"{""hidden"": 32, ""layers"": 2, ""lr"": 0.003, ""length"": 32, ""half_life"": 14.0, ""pseudo"": 2.0}",0.0,0.0,0.2,0.8
+FCAD without family frame,1h,held-out and external,"{""hidden"": 32, ""layers"": 2, ""lr"": 0.003, ""length"": 32, ""half_life"": 14.0, ""pseudo"": 2.0}",0.0,0.0,0.2,0.8
+FCAD without self frame,1h,S1,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.001, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 10.0}",0.0,0.0,0.2,0.8
+FCAD without self frame,1h,S2,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.001, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 10.0}",0.0,0.0,0.2,0.8
+FCAD without self frame,1h,S3,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.003, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 10.0}",0.0,0.0,0.2,0.8
+FCAD without self frame,1h,S5,"{""hidden"": 32, ""layers"": 2, ""lr"": 0.003, ""length"": 32, ""half_life"": 14.0, ""pseudo"": 2.0}",0.0,0.0,0.2,0.8
+FCAD without self frame,1h,S6,"{""hidden"": 32, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 2.0}",0.0,0.0,0.3,0.7
+FCAD without self frame,1h,S8,"{""hidden"": 32, ""layers"": 2, ""lr"": 0.003, ""length"": 32, ""half_life"": 14.0, ""pseudo"": 2.0}",0.0,0.0,0.2,0.8
+FCAD without self frame,1h,held-out and external,"{""hidden"": 32, ""layers"": 2, ""lr"": 0.003, ""length"": 32, ""half_life"": 14.0, ""pseudo"": 2.0}",0.0,0.0,0.2,0.8
+FCAD without population frame,1h,S1,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.001, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 10.0}",0.0,0.1,0.0,0.9
+FCAD without population frame,1h,S2,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.001, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 10.0}",0.0,0.1,0.0,0.9
+FCAD without population frame,1h,S3,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.003, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 10.0}",0.0,0.2,0.0,0.8
+FCAD without population frame,1h,S5,"{""hidden"": 32, ""layers"": 2, ""lr"": 0.003, ""length"": 32, ""half_life"": 14.0, ""pseudo"": 2.0}",0.0,0.1,0.0,0.9
+FCAD without population frame,1h,S6,"{""hidden"": 32, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 2.0}",0.1,0.1,0.0,0.8
+FCAD without population frame,1h,S8,"{""hidden"": 32, ""layers"": 2, ""lr"": 0.003, ""length"": 32, ""half_life"": 14.0, ""pseudo"": 2.0}",0.0,0.1,0.0,0.9
+FCAD without population frame,1h,held-out and external,"{""hidden"": 32, ""layers"": 2, ""lr"": 0.003, ""length"": 32, ""half_life"": 14.0, ""pseudo"": 2.0}",0.0,0.1,0.0,0.9
+FCAD without shrinkage,1h,S1,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.001, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 10.0}",0.0,0.0,0.2,0.8
+FCAD without shrinkage,1h,S2,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.001, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 10.0}",0.0,0.0,0.2,0.8
+FCAD without shrinkage,1h,S3,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.003, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 10.0}",0.0,0.0,0.2,0.8
+FCAD without shrinkage,1h,S5,"{""hidden"": 32, ""layers"": 2, ""lr"": 0.003, ""length"": 32, ""half_life"": 14.0, ""pseudo"": 2.0}",0.0,0.0,0.2,0.8
+FCAD without shrinkage,1h,S6,"{""hidden"": 32, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 2.0}",0.0,0.0,0.3,0.7
+FCAD without shrinkage,1h,S8,"{""hidden"": 32, ""layers"": 2, ""lr"": 0.003, ""length"": 32, ""half_life"": 14.0, ""pseudo"": 2.0}",0.0,0.0,0.2,0.8
+FCAD without shrinkage,1h,held-out and external,"{""hidden"": 32, ""layers"": 2, ""lr"": 0.003, ""length"": 32, ""half_life"": 14.0, ""pseudo"": 2.0}",0.0,0.0,0.2,0.8
+FCAD frames only (no GRU),1h,S1,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.001, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 10.0}",0.0,0.0,1.0,0.0
+FCAD frames only (no GRU),1h,S2,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.001, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 10.0}",0.0,0.0,1.0,0.0
+FCAD frames only (no GRU),1h,S3,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.003, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 10.0}",0.0,0.0,1.0,0.0
+FCAD frames only (no GRU),1h,S5,"{""hidden"": 32, ""layers"": 2, ""lr"": 0.003, ""length"": 32, ""half_life"": 14.0, ""pseudo"": 2.0}",0.0,0.0,1.0,0.0
+FCAD frames only (no GRU),1h,S6,"{""hidden"": 32, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 2.0}",0.0,0.0,1.0,0.0
+FCAD frames only (no GRU),1h,S8,"{""hidden"": 32, ""layers"": 2, ""lr"": 0.003, ""length"": 32, ""half_life"": 14.0, ""pseudo"": 2.0}",0.0,0.0,1.0,0.0
+FCAD frames only (no GRU),1h,held-out and external,"{""hidden"": 32, ""layers"": 2, ""lr"": 0.003, ""length"": 32, ""half_life"": 14.0, ""pseudo"": 2.0}",0.0,0.0,1.0,0.0
+"FCAD without family frame, own search",1h,S1,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.001, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 10.0}",0.0,0.0,0.2,0.8
+"FCAD without family frame, own search",1h,S2,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.001, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 10.0}",0.0,0.0,0.2,0.8
+"FCAD without family frame, own search",1h,S3,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.003, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 10.0}",0.0,0.0,0.2,0.8
+"FCAD without family frame, own search",1h,S5,"{""hidden"": 32, ""layers"": 2, ""lr"": 0.003, ""length"": 32, ""half_life"": 14.0, ""pseudo"": 2.0}",0.0,0.0,0.2,0.8
+"FCAD without family frame, own search",1h,S6,"{""hidden"": 32, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 2.0}",0.0,0.0,0.3,0.7
+"FCAD without family frame, own search",1h,S8,"{""hidden"": 32, ""layers"": 2, ""lr"": 0.003, ""length"": 32, ""half_life"": 14.0, ""pseudo"": 2.0}",0.0,0.0,0.2,0.8
+"FCAD without family frame, own search",1h,held-out and external,"{""hidden"": 32, ""layers"": 2, ""lr"": 0.003, ""length"": 32, ""half_life"": 14.0, ""pseudo"": 2.0}",0.0,0.0,0.2,0.8
+FCAD with equal weights,1h,S1,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.001, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 10.0}",0.25,0.25,0.25,0.25
+FCAD with equal weights,1h,S2,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.003, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 10.0}",0.25,0.25,0.25,0.25
+FCAD with equal weights,1h,S3,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.25,0.25,0.25,0.25
+FCAD with equal weights,1h,S5,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.003, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 10.0}",0.25,0.25,0.25,0.25
+FCAD with equal weights,1h,S6,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.003, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 10.0}",0.25,0.25,0.25,0.25
+FCAD with equal weights,1h,S8,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.003, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 10.0}",0.25,0.25,0.25,0.25
+FCAD with equal weights,1h,held-out and external,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.003, ""length"": 32, ""half_life"": 3.0, ""pseudo"": 10.0}",0.25,0.25,0.25,0.25
+B1 static rules,24h,S1,"{""percentile"": 99.5}",,,,
+B1 static rules,24h,S2,"{""percentile"": 99.9}",,,,
+B1 static rules,24h,S3,"{""percentile"": 99.9}",,,,
+B1 static rules,24h,S5,"{""percentile"": 99.9}",,,,
+B1 static rules,24h,S6,"{""percentile"": 99.9}",,,,
+B1 static rules,24h,S8,"{""percentile"": 99.9}",,,,
+B1 static rules,24h,held-out and external,"{""percentile"": 99.9}",,,,
+B2 Isolation Forest,24h,S1,"{""trees"": 300, ""rows"": 4096, ""features"": 0.5}",,,,
+B2 Isolation Forest,24h,S2,"{""trees"": 100, ""rows"": 4096, ""features"": 0.5}",,,,
+B2 Isolation Forest,24h,S3,"{""trees"": 300, ""rows"": 4096, ""features"": 0.5}",,,,
+B2 Isolation Forest,24h,S5,"{""trees"": 300, ""rows"": 4096, ""features"": 0.5}",,,,
+B2 Isolation Forest,24h,S6,"{""trees"": 300, ""rows"": 4096, ""features"": 0.5}",,,,
+B2 Isolation Forest,24h,S8,"{""trees"": 300, ""rows"": 4096, ""features"": 0.5}",,,,
+B2 Isolation Forest,24h,held-out and external,"{""trees"": 300, ""rows"": 4096, ""features"": 0.5}",,,,
+B2 LOF,24h,S1,"{""k"": 100}",,,,
+B2 LOF,24h,S2,"{""k"": 100}",,,,
+B2 LOF,24h,S3,"{""k"": 100}",,,,
+B2 LOF,24h,S5,"{""k"": 100}",,,,
+B2 LOF,24h,S6,"{""k"": 100}",,,,
+B2 LOF,24h,S8,"{""k"": 100}",,,,
+B2 LOF,24h,held-out and external,"{""k"": 100}",,,,
+B3 DeepLog,24h,S1,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.003, ""length"": 16, ""top_g"": 15}",,,,
+B3 DeepLog,24h,S2,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.003, ""length"": 16, ""top_g"": 15}",,,,
+B3 DeepLog,24h,S3,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.003, ""length"": 16, ""top_g"": 15}",,,,
+B3 DeepLog,24h,S5,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.003, ""length"": 16, ""top_g"": 15}",,,,
+B3 DeepLog,24h,S6,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.0003, ""length"": 16, ""top_g"": 9}",,,,
+B3 DeepLog,24h,S8,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.003, ""length"": 16, ""top_g"": 15}",,,,
+B3 DeepLog,24h,held-out and external,"{""hidden"": 64, ""layers"": 2, ""lr"": 0.003, ""length"": 16, ""top_g"": 15}",,,,
+B4 Tuor-style LSTM,24h,S1,"{""hidden"": 32, ""lr"": 0.001, ""epochs"": 6, ""batch"": 128}",,,,
+B4 Tuor-style LSTM,24h,S2,"{""hidden"": 32, ""lr"": 0.001, ""epochs"": 6, ""batch"": 128}",,,,
+B4 Tuor-style LSTM,24h,S3,"{""hidden"": 32, ""lr"": 0.001, ""epochs"": 6, ""batch"": 128}",,,,
+B4 Tuor-style LSTM,24h,S5,"{""hidden"": 32, ""lr"": 0.001, ""epochs"": 6, ""batch"": 128}",,,,
+B4 Tuor-style LSTM,24h,S6,"{""hidden"": 32, ""lr"": 0.001, ""epochs"": 6, ""batch"": 128}",,,,
+B4 Tuor-style LSTM,24h,S8,"{""hidden"": 32, ""lr"": 0.001, ""epochs"": 6, ""batch"": 128}",,,,
+B4 Tuor-style LSTM,24h,held-out and external,"{""hidden"": 32, ""lr"": 0.001, ""epochs"": 6, ""batch"": 128}",,,,
+FCAD,24h,S1,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.4,0.0,0.3,0.3
+FCAD,24h,S2,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.3,0.0,0.3,0.4
+FCAD,24h,S3,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.3,0.0,0.2,0.5
+FCAD,24h,S5,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.3,0.0,0.3,0.4
+FCAD,24h,S6,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.3,0.0,0.3,0.4
+FCAD,24h,S8,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.3,0.0,0.3,0.4
+FCAD,24h,held-out and external,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.3,0.0,0.3,0.4
+FCAD without family frame,24h,S1,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.4,0.0,0.3,0.3
+FCAD without family frame,24h,S2,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.3,0.0,0.3,0.4
+FCAD without family frame,24h,S3,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.3,0.0,0.2,0.5
+FCAD without family frame,24h,S5,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.3,0.0,0.3,0.4
+FCAD without family frame,24h,S6,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.3,0.0,0.3,0.4
+FCAD without family frame,24h,S8,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.3,0.0,0.3,0.4
+FCAD without family frame,24h,held-out and external,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.3,0.0,0.3,0.4
+FCAD without self frame,24h,S1,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.0,0.0,0.5,0.5
+FCAD without self frame,24h,S2,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.0,0.0,0.5,0.5
+FCAD without self frame,24h,S3,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.0,0.0,0.5,0.5
+FCAD without self frame,24h,S5,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.0,0.0,0.5,0.5
+FCAD without self frame,24h,S6,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.0,0.0,0.5,0.5
+FCAD without self frame,24h,S8,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.0,0.0,0.5,0.5
+FCAD without self frame,24h,held-out and external,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.0,0.0,0.5,0.5
+FCAD without population frame,24h,S1,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.3,0.1,0.0,0.6
+FCAD without population frame,24h,S2,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.4,0.1,0.0,0.5
+FCAD without population frame,24h,S3,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.3,0.0,0.0,0.7
+FCAD without population frame,24h,S5,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.3,0.1,0.0,0.6
+FCAD without population frame,24h,S6,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.3,0.1,0.0,0.6
+FCAD without population frame,24h,S8,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.3,0.1,0.0,0.6
+FCAD without population frame,24h,held-out and external,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.3,0.1,0.0,0.6
+FCAD without shrinkage,24h,S1,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.4,0.0,0.3,0.3
+FCAD without shrinkage,24h,S2,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.3,0.0,0.3,0.4
+FCAD without shrinkage,24h,S3,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.3,0.0,0.2,0.5
+FCAD without shrinkage,24h,S5,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.3,0.0,0.3,0.4
+FCAD without shrinkage,24h,S6,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.3,0.0,0.3,0.4
+FCAD without shrinkage,24h,S8,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.3,0.0,0.3,0.4
+FCAD without shrinkage,24h,held-out and external,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.3,0.0,0.3,0.4
+FCAD frames only (no GRU),24h,S1,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.4,0.0,0.6,0.0
+FCAD frames only (no GRU),24h,S2,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.4,0.0,0.6,0.0
+FCAD frames only (no GRU),24h,S3,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.4,0.0,0.6,0.0
+FCAD frames only (no GRU),24h,S5,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.4,0.0,0.6,0.0
+FCAD frames only (no GRU),24h,S6,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.4,0.0,0.6,0.0
+FCAD frames only (no GRU),24h,S8,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.4,0.0,0.6,0.0
+FCAD frames only (no GRU),24h,held-out and external,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.4,0.0,0.6,0.0
+"FCAD without family frame, own search",24h,S1,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.4,0.0,0.3,0.3
+"FCAD without family frame, own search",24h,S2,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.3,0.0,0.3,0.4
+"FCAD without family frame, own search",24h,S3,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.3,0.0,0.2,0.5
+"FCAD without family frame, own search",24h,S5,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.3,0.0,0.3,0.4
+"FCAD without family frame, own search",24h,S6,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.3,0.0,0.3,0.4
+"FCAD without family frame, own search",24h,S8,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.3,0.0,0.3,0.4
+"FCAD without family frame, own search",24h,held-out and external,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.3,0.0,0.3,0.4
+FCAD with equal weights,24h,S1,"{""hidden"": 32, ""layers"": 2, ""lr"": 0.001, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 20.0}",0.25,0.25,0.25,0.25
+FCAD with equal weights,24h,S2,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.25,0.25,0.25,0.25
+FCAD with equal weights,24h,S3,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 32, ""half_life"": 7.0, ""pseudo"": 5.0}",0.25,0.25,0.25,0.25
+FCAD with equal weights,24h,S5,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 64, ""half_life"": 7.0, ""pseudo"": 10.0}",0.25,0.25,0.25,0.25
+FCAD with equal weights,24h,S6,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 64, ""half_life"": 7.0, ""pseudo"": 10.0}",0.25,0.25,0.25,0.25
+FCAD with equal weights,24h,S8,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 64, ""half_life"": 7.0, ""pseudo"": 10.0}",0.25,0.25,0.25,0.25
+FCAD with equal weights,24h,held-out and external,"{""hidden"": 128, ""layers"": 1, ""lr"": 0.003, ""length"": 64, ""half_life"": 7.0, ""pseudo"": 10.0}",0.25,0.25,0.25,0.25

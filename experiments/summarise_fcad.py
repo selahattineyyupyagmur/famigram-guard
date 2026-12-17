@@ -2,26 +2,14 @@
 import sys
 from pathlib import Path
 
-import numpy as np
 import pandas as pd
 from sklearn.metrics import average_precision_score
 
 from experiments.evaluate import BASELINES, VARIANTS, WINDOWS, load
+from experiments.tables import ci, md
 from sim.attacks import TUNING
 
 OUT = Path(sys.argv[1] if len(sys.argv) > 1 else "results/fcad_dev")
-T3 = 4.303                                               # Student t, 2 degrees of freedom, 95%
-
-
-def md(df, index, fmt="{:.3f}"):
-    head = "| " + " | ".join([index] + [str(c) for c in df.columns]) + " |\n" + "|---" * (len(df.columns) + 1) + "|\n"
-    return head + "".join("| " + " | ".join([str(i)] + [x if isinstance(x, str) else fmt.format(x) for x in r]) + " |\n"
-                          for i, r in zip(df.index, df.to_numpy()))
-
-
-def ci(x):
-    x = np.asarray(x, float)
-    return f"{x.mean():+.3f} [{x.mean() - T3 * x.std(ddof=1) / 3 ** .5:+.3f}, {x.mean() + T3 * x.std(ddof=1) / 3 ** .5:+.3f}]"
 
 
 d = pd.read_csv(OUT / "scores.csv", keep_default_na=False)

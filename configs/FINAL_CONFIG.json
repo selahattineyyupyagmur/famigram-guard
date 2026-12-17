@@ -1,0 +1,2337 @@
+{
+ "note": "Frozen after the hyper-parameter search (plans/TUNING_PLAN.md). Used once, for seeds 100-109, weeks 7-8 and the held-out and external scenarios. Not edited afterwards.",
+ "tuning_scenarios": [
+  "S1",
+  "S2",
+  "S3",
+  "S5",
+  "S6",
+  "S8"
+ ],
+ "windows": {
+  "1h": {
+   "B1 static rules": {
+    "S1": {
+     "configuration": {
+      "percentile": 99.9
+     }
+    },
+    "S2": {
+     "configuration": {
+      "percentile": 99.9
+     }
+    },
+    "S3": {
+     "configuration": {
+      "percentile": 99.9
+     }
+    },
+    "S5": {
+     "configuration": {
+      "percentile": 99.9
+     }
+    },
+    "S6": {
+     "configuration": {
+      "percentile": 99.9
+     }
+    },
+    "S8": {
+     "configuration": {
+      "percentile": 99.9
+     }
+    },
+    "held-out and external": {
+     "configuration": {
+      "percentile": 99.9
+     }
+    }
+   },
+   "B2 Isolation Forest": {
+    "S1": {
+     "configuration": {
+      "trees": 100,
+      "rows": 4096,
+      "features": 1.0
+     }
+    },
+    "S2": {
+     "configuration": {
+      "trees": 100,
+      "rows": 4096,
+      "features": 1.0
+     }
+    },
+    "S3": {
+     "configuration": {
+      "trees": 100,
+      "rows": 4096,
+      "features": 1.0
+     }
+    },
+    "S5": {
+     "configuration": {
+      "trees": 100,
+      "rows": 4096,
+      "features": 1.0
+     }
+    },
+    "S6": {
+     "configuration": {
+      "trees": 100,
+      "rows": 4096,
+      "features": 1.0
+     }
+    },
+    "S8": {
+     "configuration": {
+      "trees": 100,
+      "rows": 4096,
+      "features": 1.0
+     }
+    },
+    "held-out and external": {
+     "configuration": {
+      "trees": 100,
+      "rows": 4096,
+      "features": 1.0
+     }
+    }
+   },
+   "B2 LOF": {
+    "S1": {
+     "configuration": {
+      "k": 100
+     }
+    },
+    "S2": {
+     "configuration": {
+      "k": 100
+     }
+    },
+    "S3": {
+     "configuration": {
+      "k": 100
+     }
+    },
+    "S5": {
+     "configuration": {
+      "k": 100
+     }
+    },
+    "S6": {
+     "configuration": {
+      "k": 100
+     }
+    },
+    "S8": {
+     "configuration": {
+      "k": 100
+     }
+    },
+    "held-out and external": {
+     "configuration": {
+      "k": 100
+     }
+    }
+   },
+   "B3 DeepLog": {
+    "S1": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 2,
+      "lr": 0.0003,
+      "length": 32,
+      "top_g": 5
+     }
+    },
+    "S2": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 2,
+      "lr": 0.0003,
+      "length": 32,
+      "top_g": 5
+     }
+    },
+    "S3": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 1,
+      "lr": 0.001,
+      "length": 32,
+      "top_g": 15
+     }
+    },
+    "S5": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 2,
+      "lr": 0.001,
+      "length": 16,
+      "top_g": 5
+     }
+    },
+    "S6": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 2,
+      "lr": 0.0003,
+      "length": 32,
+      "top_g": 5
+     }
+    },
+    "S8": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 2,
+      "lr": 0.0003,
+      "length": 32,
+      "top_g": 5
+     }
+    },
+    "held-out and external": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 2,
+      "lr": 0.0003,
+      "length": 32,
+      "top_g": 5
+     }
+    }
+   },
+   "B4 Tuor-style LSTM": {
+    "S1": {
+     "configuration": {
+      "hidden": 32,
+      "lr": 0.001,
+      "epochs": 6,
+      "batch": 128
+     }
+    },
+    "S2": {
+     "configuration": {
+      "hidden": 32,
+      "lr": 0.001,
+      "epochs": 6,
+      "batch": 128
+     }
+    },
+    "S3": {
+     "configuration": {
+      "hidden": 32,
+      "lr": 0.001,
+      "epochs": 6,
+      "batch": 128
+     }
+    },
+    "S5": {
+     "configuration": {
+      "hidden": 32,
+      "lr": 0.001,
+      "epochs": 6,
+      "batch": 128
+     }
+    },
+    "S6": {
+     "configuration": {
+      "hidden": 32,
+      "lr": 0.001,
+      "epochs": 6,
+      "batch": 128
+     }
+    },
+    "S8": {
+     "configuration": {
+      "hidden": 32,
+      "lr": 0.001,
+      "epochs": 6,
+      "batch": 128
+     }
+    },
+    "held-out and external": {
+     "configuration": {
+      "hidden": 32,
+      "lr": 0.001,
+      "epochs": 6,
+      "batch": 128
+     }
+    }
+   },
+   "FCAD": {
+    "S1": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.001,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 10.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.8
+     }
+    },
+    "S2": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.001,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 10.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.8
+     }
+    },
+    "S3": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 10.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.8
+     }
+    },
+    "S5": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 14.0,
+      "pseudo": 2.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.8
+     }
+    },
+    "S6": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 2.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.3,
+      "gru": 0.7
+     }
+    },
+    "S8": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 14.0,
+      "pseudo": 2.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.8
+     }
+    },
+    "held-out and external": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 14.0,
+      "pseudo": 2.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.8
+     }
+    }
+   },
+   "FCAD without family frame": {
+    "S1": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.001,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 10.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.8
+     }
+    },
+    "S2": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.001,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 10.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.8
+     }
+    },
+    "S3": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 10.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.8
+     }
+    },
+    "S5": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 14.0,
+      "pseudo": 2.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.8
+     }
+    },
+    "S6": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 2.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.3,
+      "gru": 0.7
+     }
+    },
+    "S8": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 14.0,
+      "pseudo": 2.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.8
+     }
+    },
+    "held-out and external": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 14.0,
+      "pseudo": 2.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.8
+     }
+    }
+   },
+   "FCAD without self frame": {
+    "S1": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.001,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 10.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.8
+     }
+    },
+    "S2": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.001,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 10.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.8
+     }
+    },
+    "S3": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 10.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.8
+     }
+    },
+    "S5": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 14.0,
+      "pseudo": 2.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.8
+     }
+    },
+    "S6": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 2.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.3,
+      "gru": 0.7
+     }
+    },
+    "S8": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 14.0,
+      "pseudo": 2.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.8
+     }
+    },
+    "held-out and external": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 14.0,
+      "pseudo": 2.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.8
+     }
+    }
+   },
+   "FCAD without population frame": {
+    "S1": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.001,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 10.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.1,
+      "population": 0.0,
+      "gru": 0.9
+     }
+    },
+    "S2": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.001,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 10.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.1,
+      "population": 0.0,
+      "gru": 0.9
+     }
+    },
+    "S3": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 10.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.2,
+      "population": 0.0,
+      "gru": 0.8
+     }
+    },
+    "S5": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 14.0,
+      "pseudo": 2.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.1,
+      "population": 0.0,
+      "gru": 0.9
+     }
+    },
+    "S6": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 2.0
+     },
+     "weights": {
+      "self": 0.1,
+      "family": 0.1,
+      "population": 0.0,
+      "gru": 0.8
+     }
+    },
+    "S8": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 14.0,
+      "pseudo": 2.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.1,
+      "population": 0.0,
+      "gru": 0.9
+     }
+    },
+    "held-out and external": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 14.0,
+      "pseudo": 2.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.1,
+      "population": 0.0,
+      "gru": 0.9
+     }
+    }
+   },
+   "FCAD without shrinkage": {
+    "S1": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.001,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 10.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.8
+     }
+    },
+    "S2": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.001,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 10.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.8
+     }
+    },
+    "S3": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 10.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.8
+     }
+    },
+    "S5": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 14.0,
+      "pseudo": 2.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.8
+     }
+    },
+    "S6": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 2.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.3,
+      "gru": 0.7
+     }
+    },
+    "S8": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 14.0,
+      "pseudo": 2.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.8
+     }
+    },
+    "held-out and external": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 14.0,
+      "pseudo": 2.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.8
+     }
+    }
+   },
+   "FCAD frames only (no GRU)": {
+    "S1": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.001,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 10.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 1.0,
+      "gru": 0.0
+     }
+    },
+    "S2": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.001,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 10.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 1.0,
+      "gru": 0.0
+     }
+    },
+    "S3": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 10.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 1.0,
+      "gru": 0.0
+     }
+    },
+    "S5": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 14.0,
+      "pseudo": 2.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 1.0,
+      "gru": 0.0
+     }
+    },
+    "S6": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 2.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 1.0,
+      "gru": 0.0
+     }
+    },
+    "S8": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 14.0,
+      "pseudo": 2.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 1.0,
+      "gru": 0.0
+     }
+    },
+    "held-out and external": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 14.0,
+      "pseudo": 2.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 1.0,
+      "gru": 0.0
+     }
+    }
+   },
+   "FCAD without family frame, own search": {
+    "S1": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.001,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 10.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.8
+     }
+    },
+    "S2": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.001,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 10.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.8
+     }
+    },
+    "S3": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 10.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.8
+     }
+    },
+    "S5": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 14.0,
+      "pseudo": 2.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.8
+     }
+    },
+    "S6": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 2.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.3,
+      "gru": 0.7
+     }
+    },
+    "S8": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 14.0,
+      "pseudo": 2.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.8
+     }
+    },
+    "held-out and external": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 14.0,
+      "pseudo": 2.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.8
+     }
+    }
+   },
+   "FCAD with equal weights": {
+    "S1": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.001,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 10.0
+     },
+     "weights": {
+      "self": 0.25,
+      "family": 0.25,
+      "population": 0.25,
+      "gru": 0.25
+     }
+    },
+    "S2": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 10.0
+     },
+     "weights": {
+      "self": 0.25,
+      "family": 0.25,
+      "population": 0.25,
+      "gru": 0.25
+     }
+    },
+    "S3": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.25,
+      "family": 0.25,
+      "population": 0.25,
+      "gru": 0.25
+     }
+    },
+    "S5": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 10.0
+     },
+     "weights": {
+      "self": 0.25,
+      "family": 0.25,
+      "population": 0.25,
+      "gru": 0.25
+     }
+    },
+    "S6": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 10.0
+     },
+     "weights": {
+      "self": 0.25,
+      "family": 0.25,
+      "population": 0.25,
+      "gru": 0.25
+     }
+    },
+    "S8": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 10.0
+     },
+     "weights": {
+      "self": 0.25,
+      "family": 0.25,
+      "population": 0.25,
+      "gru": 0.25
+     }
+    },
+    "held-out and external": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 3.0,
+      "pseudo": 10.0
+     },
+     "weights": {
+      "self": 0.25,
+      "family": 0.25,
+      "population": 0.25,
+      "gru": 0.25
+     }
+    }
+   }
+  },
+  "24h": {
+   "B1 static rules": {
+    "S1": {
+     "configuration": {
+      "percentile": 99.5
+     }
+    },
+    "S2": {
+     "configuration": {
+      "percentile": 99.9
+     }
+    },
+    "S3": {
+     "configuration": {
+      "percentile": 99.9
+     }
+    },
+    "S5": {
+     "configuration": {
+      "percentile": 99.9
+     }
+    },
+    "S6": {
+     "configuration": {
+      "percentile": 99.9
+     }
+    },
+    "S8": {
+     "configuration": {
+      "percentile": 99.9
+     }
+    },
+    "held-out and external": {
+     "configuration": {
+      "percentile": 99.9
+     }
+    }
+   },
+   "B2 Isolation Forest": {
+    "S1": {
+     "configuration": {
+      "trees": 300,
+      "rows": 4096,
+      "features": 0.5
+     }
+    },
+    "S2": {
+     "configuration": {
+      "trees": 100,
+      "rows": 4096,
+      "features": 0.5
+     }
+    },
+    "S3": {
+     "configuration": {
+      "trees": 300,
+      "rows": 4096,
+      "features": 0.5
+     }
+    },
+    "S5": {
+     "configuration": {
+      "trees": 300,
+      "rows": 4096,
+      "features": 0.5
+     }
+    },
+    "S6": {
+     "configuration": {
+      "trees": 300,
+      "rows": 4096,
+      "features": 0.5
+     }
+    },
+    "S8": {
+     "configuration": {
+      "trees": 300,
+      "rows": 4096,
+      "features": 0.5
+     }
+    },
+    "held-out and external": {
+     "configuration": {
+      "trees": 300,
+      "rows": 4096,
+      "features": 0.5
+     }
+    }
+   },
+   "B2 LOF": {
+    "S1": {
+     "configuration": {
+      "k": 100
+     }
+    },
+    "S2": {
+     "configuration": {
+      "k": 100
+     }
+    },
+    "S3": {
+     "configuration": {
+      "k": 100
+     }
+    },
+    "S5": {
+     "configuration": {
+      "k": 100
+     }
+    },
+    "S6": {
+     "configuration": {
+      "k": 100
+     }
+    },
+    "S8": {
+     "configuration": {
+      "k": 100
+     }
+    },
+    "held-out and external": {
+     "configuration": {
+      "k": 100
+     }
+    }
+   },
+   "B3 DeepLog": {
+    "S1": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 16,
+      "top_g": 15
+     }
+    },
+    "S2": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 16,
+      "top_g": 15
+     }
+    },
+    "S3": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 16,
+      "top_g": 15
+     }
+    },
+    "S5": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 16,
+      "top_g": 15
+     }
+    },
+    "S6": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.0003,
+      "length": 16,
+      "top_g": 9
+     }
+    },
+    "S8": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 16,
+      "top_g": 15
+     }
+    },
+    "held-out and external": {
+     "configuration": {
+      "hidden": 64,
+      "layers": 2,
+      "lr": 0.003,
+      "length": 16,
+      "top_g": 15
+     }
+    }
+   },
+   "B4 Tuor-style LSTM": {
+    "S1": {
+     "configuration": {
+      "hidden": 32,
+      "lr": 0.001,
+      "epochs": 6,
+      "batch": 128
+     }
+    },
+    "S2": {
+     "configuration": {
+      "hidden": 32,
+      "lr": 0.001,
+      "epochs": 6,
+      "batch": 128
+     }
+    },
+    "S3": {
+     "configuration": {
+      "hidden": 32,
+      "lr": 0.001,
+      "epochs": 6,
+      "batch": 128
+     }
+    },
+    "S5": {
+     "configuration": {
+      "hidden": 32,
+      "lr": 0.001,
+      "epochs": 6,
+      "batch": 128
+     }
+    },
+    "S6": {
+     "configuration": {
+      "hidden": 32,
+      "lr": 0.001,
+      "epochs": 6,
+      "batch": 128
+     }
+    },
+    "S8": {
+     "configuration": {
+      "hidden": 32,
+      "lr": 0.001,
+      "epochs": 6,
+      "batch": 128
+     }
+    },
+    "held-out and external": {
+     "configuration": {
+      "hidden": 32,
+      "lr": 0.001,
+      "epochs": 6,
+      "batch": 128
+     }
+    }
+   },
+   "FCAD": {
+    "S1": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.4,
+      "family": 0.0,
+      "population": 0.3,
+      "gru": 0.3
+     }
+    },
+    "S2": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.3,
+      "family": 0.0,
+      "population": 0.3,
+      "gru": 0.4
+     }
+    },
+    "S3": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.3,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.5
+     }
+    },
+    "S5": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.3,
+      "family": 0.0,
+      "population": 0.3,
+      "gru": 0.4
+     }
+    },
+    "S6": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.3,
+      "family": 0.0,
+      "population": 0.3,
+      "gru": 0.4
+     }
+    },
+    "S8": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.3,
+      "family": 0.0,
+      "population": 0.3,
+      "gru": 0.4
+     }
+    },
+    "held-out and external": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.3,
+      "family": 0.0,
+      "population": 0.3,
+      "gru": 0.4
+     }
+    }
+   },
+   "FCAD without family frame": {
+    "S1": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.4,
+      "family": 0.0,
+      "population": 0.3,
+      "gru": 0.3
+     }
+    },
+    "S2": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.3,
+      "family": 0.0,
+      "population": 0.3,
+      "gru": 0.4
+     }
+    },
+    "S3": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.3,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.5
+     }
+    },
+    "S5": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.3,
+      "family": 0.0,
+      "population": 0.3,
+      "gru": 0.4
+     }
+    },
+    "S6": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.3,
+      "family": 0.0,
+      "population": 0.3,
+      "gru": 0.4
+     }
+    },
+    "S8": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.3,
+      "family": 0.0,
+      "population": 0.3,
+      "gru": 0.4
+     }
+    },
+    "held-out and external": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.3,
+      "family": 0.0,
+      "population": 0.3,
+      "gru": 0.4
+     }
+    }
+   },
+   "FCAD without self frame": {
+    "S1": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.5,
+      "gru": 0.5
+     }
+    },
+    "S2": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.5,
+      "gru": 0.5
+     }
+    },
+    "S3": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.5,
+      "gru": 0.5
+     }
+    },
+    "S5": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.5,
+      "gru": 0.5
+     }
+    },
+    "S6": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.5,
+      "gru": 0.5
+     }
+    },
+    "S8": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.5,
+      "gru": 0.5
+     }
+    },
+    "held-out and external": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.0,
+      "family": 0.0,
+      "population": 0.5,
+      "gru": 0.5
+     }
+    }
+   },
+   "FCAD without population frame": {
+    "S1": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.3,
+      "family": 0.1,
+      "population": 0.0,
+      "gru": 0.6
+     }
+    },
+    "S2": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.4,
+      "family": 0.1,
+      "population": 0.0,
+      "gru": 0.5
+     }
+    },
+    "S3": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.3,
+      "family": 0.0,
+      "population": 0.0,
+      "gru": 0.7
+     }
+    },
+    "S5": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.3,
+      "family": 0.1,
+      "population": 0.0,
+      "gru": 0.6
+     }
+    },
+    "S6": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.3,
+      "family": 0.1,
+      "population": 0.0,
+      "gru": 0.6
+     }
+    },
+    "S8": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.3,
+      "family": 0.1,
+      "population": 0.0,
+      "gru": 0.6
+     }
+    },
+    "held-out and external": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.3,
+      "family": 0.1,
+      "population": 0.0,
+      "gru": 0.6
+     }
+    }
+   },
+   "FCAD without shrinkage": {
+    "S1": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.4,
+      "family": 0.0,
+      "population": 0.3,
+      "gru": 0.3
+     }
+    },
+    "S2": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.3,
+      "family": 0.0,
+      "population": 0.3,
+      "gru": 0.4
+     }
+    },
+    "S3": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.3,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.5
+     }
+    },
+    "S5": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.3,
+      "family": 0.0,
+      "population": 0.3,
+      "gru": 0.4
+     }
+    },
+    "S6": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.3,
+      "family": 0.0,
+      "population": 0.3,
+      "gru": 0.4
+     }
+    },
+    "S8": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.3,
+      "family": 0.0,
+      "population": 0.3,
+      "gru": 0.4
+     }
+    },
+    "held-out and external": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.3,
+      "family": 0.0,
+      "population": 0.3,
+      "gru": 0.4
+     }
+    }
+   },
+   "FCAD frames only (no GRU)": {
+    "S1": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.4,
+      "family": 0.0,
+      "population": 0.6,
+      "gru": 0.0
+     }
+    },
+    "S2": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.4,
+      "family": 0.0,
+      "population": 0.6,
+      "gru": 0.0
+     }
+    },
+    "S3": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.4,
+      "family": 0.0,
+      "population": 0.6,
+      "gru": 0.0
+     }
+    },
+    "S5": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.4,
+      "family": 0.0,
+      "population": 0.6,
+      "gru": 0.0
+     }
+    },
+    "S6": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.4,
+      "family": 0.0,
+      "population": 0.6,
+      "gru": 0.0
+     }
+    },
+    "S8": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.4,
+      "family": 0.0,
+      "population": 0.6,
+      "gru": 0.0
+     }
+    },
+    "held-out and external": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.4,
+      "family": 0.0,
+      "population": 0.6,
+      "gru": 0.0
+     }
+    }
+   },
+   "FCAD without family frame, own search": {
+    "S1": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.4,
+      "family": 0.0,
+      "population": 0.3,
+      "gru": 0.3
+     }
+    },
+    "S2": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.3,
+      "family": 0.0,
+      "population": 0.3,
+      "gru": 0.4
+     }
+    },
+    "S3": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.3,
+      "family": 0.0,
+      "population": 0.2,
+      "gru": 0.5
+     }
+    },
+    "S5": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.3,
+      "family": 0.0,
+      "population": 0.3,
+      "gru": 0.4
+     }
+    },
+    "S6": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.3,
+      "family": 0.0,
+      "population": 0.3,
+      "gru": 0.4
+     }
+    },
+    "S8": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.3,
+      "family": 0.0,
+      "population": 0.3,
+      "gru": 0.4
+     }
+    },
+    "held-out and external": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.3,
+      "family": 0.0,
+      "population": 0.3,
+      "gru": 0.4
+     }
+    }
+   },
+   "FCAD with equal weights": {
+    "S1": {
+     "configuration": {
+      "hidden": 32,
+      "layers": 2,
+      "lr": 0.001,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 20.0
+     },
+     "weights": {
+      "self": 0.25,
+      "family": 0.25,
+      "population": 0.25,
+      "gru": 0.25
+     }
+    },
+    "S2": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.25,
+      "family": 0.25,
+      "population": 0.25,
+      "gru": 0.25
+     }
+    },
+    "S3": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 32,
+      "half_life": 7.0,
+      "pseudo": 5.0
+     },
+     "weights": {
+      "self": 0.25,
+      "family": 0.25,
+      "population": 0.25,
+      "gru": 0.25
+     }
+    },
+    "S5": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 64,
+      "half_life": 7.0,
+      "pseudo": 10.0
+     },
+     "weights": {
+      "self": 0.25,
+      "family": 0.25,
+      "population": 0.25,
+      "gru": 0.25
+     }
+    },
+    "S6": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 64,
+      "half_life": 7.0,
+      "pseudo": 10.0
+     },
+     "weights": {
+      "self": 0.25,
+      "family": 0.25,
+      "population": 0.25,
+      "gru": 0.25
+     }
+    },
+    "S8": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 64,
+      "half_life": 7.0,
+      "pseudo": 10.0
+     },
+     "weights": {
+      "self": 0.25,
+      "family": 0.25,
+      "population": 0.25,
+      "gru": 0.25
+     }
+    },
+    "held-out and external": {
+     "configuration": {
+      "hidden": 128,
+      "layers": 1,
+      "lr": 0.003,
+      "length": 64,
+      "half_life": 7.0,
+      "pseudo": 10.0
+     },
+     "weights": {
+      "self": 0.25,
+      "family": 0.25,
+      "population": 0.25,
+      "gru": 0.25
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "date": "2026-12-18 01:16:50 +0300",
+ "code_commit": "472254780aa5bfe4c838a17221d5ec53d40ec4e3",
+ "uncommitted_code": true,
+ "simulator_setting": "base (version 2)",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "budget": 30,
+ "configurations": {
+  "B1 static rules": 6,
+  "B2 Isolation Forest": 12,
+  "B2 LOF": 6,
+  "B3 DeepLog": 30,
+  "B4 Tuor-style LSTM": 30,
+  "FCAD": 30
+ },
+ "space": {
+  "B1 static rules": {
+   "percentile": [
+    90,
+    95,
+    97.5,
+    99,
+    99.5,
+    99.9
+   ]
+  },
+  "B2 Isolation Forest": {
+   "trees": [
+    100,
+    300
+   ],
+   "rows": [
+    256,
+    1024,
+    4096
+   ],
+   "features": [
+    0.5,
+    1.0
+   ]
+  },
+  "B2 LOF": {
+   "k": [
+    5,
+    10,
+    20,
+    35,
+    50,
+    100
+   ]
+  },
+  "B3 DeepLog": {
+   "hidden": [
+    32,
+    64,
+    128
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "lr": [
+    0.001,
+    0.003,
+    0.0003
+   ],
+   "length": [
+    16,
+    32,
+    64
+   ],
+   "top_g": [
+    3,
+    5,
+    9,
+    15
+   ]
+  },
+  "B4 Tuor-style LSTM": {
+   "hidden": [
+    32,
+    64,
+    128
+   ],
+   "lr": [
+    0.001,
+    0.003,
+    0.01
+   ],
+   "epochs": [
+    6,
+    12,
+    24
+   ],
+   "batch": [
+    64,
+    128
+   ]
+  },
+  "FCAD": {
+   "hidden": [
+    32,
+    64,
+    128
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "lr": [
+    0.001,
+    0.003,
+    0.0003
+   ],
+   "length": [
+    32,
+    64,
+    128
+   ],
+   "half_life": [
+    3.0,
+    7.0,
+    14.0
+   ],
+   "pseudo": [
+    2.0,
+    5.0,
+    10.0,
+    20.0
+   ]
+  }
+ },
+ "defaults": {
+  "B1 static rules": {
+   "percentile": 99.5
+  },
+  "B2 Isolation Forest": {
+   "trees": 100,
+   "rows": 256,
+   "features": 1.0
+  },
+  "B2 LOF": {
+   "k": 20
+  },
+  "B3 DeepLog": {
+   "hidden": 64,
+   "layers": 1,
+   "lr": 0.001,
+   "length": 32,
+   "top_g": 9
+  },
+  "B4 Tuor-style LSTM": {
+   "hidden": 64,
+   "lr": 0.003,
+   "epochs": 12,
+   "batch": 64
+  },
+  "FCAD": {
+   "hidden": 32,
+   "layers": 1,
+   "lr": 0.001,
+   "length": 64,
+   "half_life": 7.0,
+   "pseudo": 5.0
+  }
+ }
+}

@@ -22,6 +22,7 @@ baselines and FCAD) is kept here.
 | `telemetry/` | Pseudonymised event record (HMAC ids, no content, 30-day expiry) with unit tests; `emulator/`: demo project, end to end on the Firebase emulator (`docs/EVENT_LOG_ON_EMULATOR.md`) | Runs on the emulator, not connected to any app |
 | `docs/` | Calibration, labelling rules, unused draft consent text (the pilot was dropped) | Drafts |
 | `evidence/` | Dated test summaries for Rounds 1 and 2 | 5 and 17 Dec 2026 |
+| `configs/` | `FINAL_CONFIG.json`: frozen configuration after the search with the same budget for every method (`plans/TUNING_PLAN.md`, `docs/TUNING_RESULT.md`, `results/tuning/`); SHA-256 in `FINAL_CONFIG.sha256` | **Frozen 18 Dec 2026** |
 | `fcad/` | FCAD: `METHOD.md` (written before its first result), reference frames, sequence model | Running, not tuned |
 
 ## Reproduce the development runs
@@ -35,6 +36,9 @@ python -m experiments.summarise
 python -m experiments.scores --seeds 0 1 2 --settings base no_heartbeats quiet tester_week night_owls unrelated_families busy
 python -m experiments.evaluate --settings base no_heartbeats quiet tester_week night_owls unrelated_families busy --out results/fcad_dev_v2
 python -m experiments.summarise_fcad results/fcad_dev_v2
+python -m experiments.tune compute            # hyper-parameter search, about 75 minutes on a 16-thread laptop
+python -m experiments.tune select
+python -m experiments.summarise_tuning
 node --test telemetry/test/event_log.test.mjs
 node telemetry/emulator/run.mjs            # needs Java and the Firebase CLI
 ```
@@ -48,5 +52,5 @@ Files listed in `FREEZE.md` are not edited after the freeze commit. A needed cha
 
 ```bash
 git log --follow scenarios/                 # first commit = freeze commit
-sha256sum -c FREEZE.sha256 EXTERNAL.sha256 EXTERNAL_NUMBERS.sha256  # every line must say OK
+sha256sum -c FREEZE.sha256 EXTERNAL.sha256 EXTERNAL_NUMBERS.sha256 FINAL_CONFIG.sha256  # every line must say OK
 ```
