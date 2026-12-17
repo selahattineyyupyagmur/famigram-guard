@@ -2,6 +2,7 @@ numpy
 scipy
 pandas
 scikit-learn
+torch
 PyYAML
 matplotlib
 pytest
