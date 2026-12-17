@@ -123,6 +123,17 @@ def test_s6_numbers_for_both_variants(run):
         assert n == {"low": 5, "medium": 25, "high": 100}[e.level]
 
 
+def test_missing_heartbeat_is_no_giveaway():
+    """In version 1 every normal score had a recent ping and no forged one had: one rule separated them (docs/S5_ARTEFACT.md)."""
+    w, ev, _, _ = prepare("base", 0)
+    n = ev[~ev.attack]
+    day = (n.t // DAY).astype(int)
+    pinged = set(zip(n.u[n.type == T["active_ping"]], day[n.type == T["active_ping"]]))
+    score = n.type == T["game_score_write"]
+    without = np.mean([(u, d) not in pinged for u, d in zip(n.u[score], day[score])])
+    assert 0.08 < without < 0.25
+
+
 def test_s8_stays_in_the_night(run):
     for e in (e for e in run[2] if e.scenario == "S8"):
         assert ((e.frame().t % DAY) < 5.02 * 3600).all()

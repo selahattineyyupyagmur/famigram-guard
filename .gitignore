@@ -3,3 +3,5 @@ __pycache__/
 node_modules/
 *.log
 cache/
+.env.local
+telemetry/emulator/functions/event_log.mjs

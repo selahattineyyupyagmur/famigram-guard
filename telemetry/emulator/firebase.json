@@ -1,0 +1,17 @@
+{
+  "firestore": { "rules": "firestore.rules" },
+  "storage": { "rules": "storage.rules" },
+  "functions": [{ "source": "functions", "codebase": "telemetry" }],
+  "emulators": {
+    "singleProjectMode": true,
+    "hub": { "port": 4710 },
+    "logging": { "port": 4810 },
+    "eventarc": { "port": 9810 },
+    "tasks": { "port": 9820 },
+    "auth": { "port": 9410 },
+    "firestore": { "port": 8410, "websocketPort": 9420 },
+    "functions": { "port": 5410 },
+    "storage": { "port": 9430 },
+    "ui": { "enabled": false }
+  }
+}

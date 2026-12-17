@@ -1,0 +1,16 @@
+rules_version = '2';
+// Rules of the DEMO project only (not the rules of the Famigram app). Two points matter here:
+//   1. no client can read or write the event log;
+//   2. `by` is always the signed-in account, because the emulator does not tell a trigger who made a write.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function me() { return request.auth != null && request.resource.data.by == request.auth.uid; }
+    function mine() { return request.auth != null && resource.data.by == request.auth.uid; }
+    match /event_log/{id} { allow read, write: if false; }
+    match /{collection}/{id} {
+      allow create, update: if collection != 'event_log' && me();
+      allow delete: if collection != 'event_log' && mine();
+    }
+    match /families/{family}/members/{user} { allow create, update: if me(); }
+  }
+}

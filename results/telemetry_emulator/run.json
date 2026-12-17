@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-17T20:17:50.949Z",
+ "where": "Firebase emulator on a laptop, not the cloud",
+ "records": 182,
+ "types_observed": 26,
+ "types_in_schema": 31,
+ "burst_writes": 150,
+ "burst_recorded": 150,
+ "burst_seconds": 0.402,
+ "delay_ms": {
+  "median": 534,
+  "p95": 974,
+  "max": 1019
+ }
+}

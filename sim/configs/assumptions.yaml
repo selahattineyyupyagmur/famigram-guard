@@ -5,7 +5,7 @@
 #   rule      = follows from the platform (limits, roles, schema)
 #   assumed   = my assumption, no measurement behind it
 #   anchored  = compared with aggregate counts of the closed test (docs/CALIBRATION.md)
-version: 1
+version: 2                             # v2 (17 Dec 2026): missing heartbeats added, see docs/S5_ARTEFACT.md
 written: 2026-12-17
 
 base:
@@ -73,6 +73,8 @@ base:
     relogin_per_session: 0.010         # assumed: sign-in is rare on phones
     new_device_per_day: 0.0083         # assumed: one new device in about 120 days
     region_change_per_day: 0.0167      # assumed: one trip in about 60 days
+    users_without_heartbeat: 0.05      # assumed: the phone never reports (battery saving, old version)
+    heartbeat_lost_per_user_day: 0.10  # assumed: no report on that day (offline, app in the background)
   benign_bursts:                       # assumed. Normal behaviour that LOOKS like an attack, so the task is not trivial
     family_day_per_family_day: 0.04    # birthday or holiday: extra sessions full of posts, comments and messages
     photo_dump_per_user_day: 0.010     # 5-25 uploads in 10-40 minutes
@@ -94,3 +96,5 @@ settings:
     benign_bursts: {game_night_per_user_day: 0.030}
   unrelated_families:                  # relatives do not resemble each other
     activity: {family_sigma: 0.0}
+  no_heartbeats:                       # no active_ping at all, also not from attackers: does a method live from this signal?
+    derived: {users_without_heartbeat: 1.0}

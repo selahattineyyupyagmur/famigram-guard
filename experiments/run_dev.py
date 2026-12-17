@@ -37,6 +37,8 @@ def prepare(setting, seed):
     scored[fams[: len(fams) // 2]] = True
     in_score = scored[w.home]
     ev, episodes = inject(w, TUNING, np.flatnonzero(in_score), TRAIN_END, DEV_END - 1, PER_CELL, seed)
+    if w.cfg["derived"]["users_without_heartbeat"] >= 1:  # setting no_heartbeats: attackers do not send any either
+        ev = ev[ev.type != T["active_ping"]]
     return w, ev[ev.t < DEV_END * DAY], episodes, in_score
 
 

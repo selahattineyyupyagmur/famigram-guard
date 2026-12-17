@@ -155,6 +155,12 @@ def simulate(cfg, seed):
     ty = np.concatenate([p[2] for p in parts]).astype(np.int64)
     keep = (t >= joined[u] * DAY) & (t < days * DAY)
     w.events = _targets(w, rng, t[keep], u[keep], ty[keep])
+    # The heartbeat is reported by the phone, so it can be missing. Own random stream: every other event stays the same.
+    r2 = np.random.default_rng([seed, 6])
+    silent = (r2.random(n) < d["users_without_heartbeat"])[:, None] | (r2.random((n, days)) < d["heartbeat_lost_per_user_day"])
+    ev = w.events
+    lost = (ev.type == T["active_ping"]).to_numpy() & silent[ev.u.to_numpy(), (ev.t.to_numpy() // DAY).astype(int)]
+    w.events = ev[~lost].reset_index(drop=True)
     return w
 
 
