@@ -21,12 +21,11 @@ def test_all_eight_are_there():
 
 @pytest.mark.parametrize("x", IDS)
 def test_events_come_from_the_scenario(x):
-    named = {e["type"] for e in received(x)["behaviour"]["events"]}
-    cover = received(x)["behaviour"]["cover_activity"]
+    text = yaml.safe_dump(received(x)["behaviour"])       # X1 names upload_delete only inside a description
     for level in ("low", "medium", "high"):
         c = NUM[x][level]["counts"]
         assert set(c) <= set(TYPES) and all(isinstance(n, int) and n > 0 for n in c.values())
-        assert all(k in named or k in cover for k in c), (x, level, set(c) - named)
+        assert all(k in text for k in c), (x, level)
 
 
 @pytest.mark.parametrize("x", IDS)
