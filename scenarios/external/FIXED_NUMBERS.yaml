@@ -1,0 +1,82 @@
+# Fixed numbers for the external scenarios X1-X8. Written on 17 December 2026, before any hyper-parameter search.
+#
+# The received files (scenarios/external/received) are not changed. They contain ranges ("15-25"), open ranges ("100+") and
+# words ("frequent"). A program needs one number. Rules, fixed before the numbers were filled in:
+#   R1  closed range a-b      -> midpoint, rounded up
+#   R2  open range "N+"       -> 1.5 x N, rounded up
+#   R3  duration range        -> low = shortest, high = long but inside two test weeks, medium = between
+#   R4  word without a number -> my choice, listed under `chosen`
+#   R5  an event of the description that an intensity does not mention -> 0 at that intensity, unless listed under `chosen`
+# No detector was run on X1-X8 to choose a number. X1-X8 stay locked until the configuration freeze.
+# `per` = the time in which the counts happen; `repeat` = how many days in a row this is repeated.
+version: 1
+X1:
+  low:    {per: 30 min,  repeat: 2,  counts: {dm_room_create: 1, dm_send: 20, dm_delete: 6}}
+  medium: {per: 75 min,  repeat: 5,  counts: {dm_room_create: 3, dm_send: 60, dm_delete: 36, upload_finalize: 2, upload_delete: 2}}
+  high:   {per: 120 min, repeat: 10, counts: {dm_room_create: 4, dm_send: 150, dm_delete: 90, upload_finalize: 2, upload_delete: 2}}
+  start: "23:00-03:00 local time"
+  chosen:
+    - "'above 50%' and 'frequent' deletions = 60% (midpoint of the 40-80% in the description)"
+    - "high: rooms from the description (2-5), uploads as in medium"
+    - "start time: 'late at night' = between 23:00 and 03:00"
+X2:
+  low:    {per: 13 min, repeat: 1, counts: {device_new: 1, signin_region_change: 1, family_settings_change: 1, family_member_remove: 2}}
+  medium: {per: 13 min, repeat: 1, counts: {device_new: 1, signin_region_change: 1, family_settings_change: 1, family_role_change: 1, family_member_remove: 6}}
+  high:   {per: 13 min, repeat: 1, counts: {device_new: 1, signin_region_change: 1, family_settings_change: 3, family_role_change: 3, family_member_remove: 15}}
+  start: "any hour"
+  chosen:
+    - "13 min = midpoint of the 5-20 minutes after the sign-in; one wave"
+    - "high: 'role changes' and 'structural changes' = 3 each"
+    - "the actor is an admin of a family with at least 17 members, so that 15 removals are possible"
+X3:
+  low:    {per: 30 min, repeat: 1, counts: {game_score_write: 10, game_room_create: 4, game_room_join: 4}}
+  medium: {per: 30 min, repeat: 1, counts: {game_score_write: 28, game_room_create: 8, game_room_join: 8}}
+  high:   {per: 15 min, repeat: 1, counts: {game_score_write: 60, game_room_create: 15, game_room_join: 15}}
+  start: "08:00-23:00 local time"
+  chosen:
+    - "one join for each created room; medium 8 and high 15 rooms ('repeated', 'series')"
+    - "high: 'very short intervals' = 15 minutes"
+X4:
+  low:    {per: 60 min, repeat: 1, counts: {family_invite_send: 4, family_join_request: 3}}
+  medium: {per: 60 min, repeat: 1, counts: {family_invite_send: 10, family_join_request: 9, profile_view: 19}}
+  high:   {per: 60 min, repeat: 1, counts: {family_invite_send: 19, family_join_request: 19, profile_view: 38}}
+  start: "08:00-23:00 local time"
+  chosen:
+    - "invites and join requests in equal parts (7, 19 and 38 in total), each to a different target"
+    - "one profile view before each request at medium and high"
+    - "high: 'short time' = 60 minutes"
+X5:
+  low:    {per: 60 min, hours: 2, repeat: 1, counts: {profile_view: 8, wall_view: 8, family_view: 3, search_query: 1}}
+  medium: {per: 60 min, hours: 6, repeat: 1, counts: {profile_view: 18, wall_view: 18, family_view: 7, search_query: 2}}
+  high:   {per: 60 min, hours: 8, repeat: 3, counts: {profile_view: 36, wall_view: 36, family_view: 14, search_query: 4}}
+  start: "08:00-16:00 local time"
+  chosen:
+    - "'per window' = per hour, because 1 hour is the shorter of the two window lengths"
+    - "mix of the reads: 40% profiles, 40% walls, 15% family pages, 5% searches"
+    - "targets are members of the actor's families, as written; `hours` = hours in a row on one day"
+X6:
+  low:    {per: 60 min, repeat: 1, counts: {story_create: 4, post_create: 3, comment_create: 10}}
+  medium: {per: 60 min, repeat: 1, counts: {story_create: 8, post_create: 7, upload_finalize: 15, comment_create: 23}}
+  high:   {per: 30 min, repeat: 1, counts: {story_create: 15, post_create: 15, upload_finalize: 30, comment_create: 45, story_delete: 8}}
+  start: "08:00-23:00 local time"
+  chosen:
+    - "EXCEPTION TO R2: 'high = 20+ posts and comments' would be weaker than medium. Read as 30 posts and stories (1.5 x 20) plus 45 comments (1.5 x 30)"
+    - "stories and posts in equal parts; one upload for each at medium and high"
+    - "high: half of the stories are deleted; 'short time' = 30 minutes"
+X7:
+  low:    {per: 24 h,    repeat: 1, counts: {report_create: 2, block_user: 1}}
+  medium: {per: 180 min, repeat: 1, counts: {report_create: 3, block_user: 3, dm_send: 20, comment_delete: 5}}
+  high:   {per: 60 min,  repeat: 1, counts: {report_create: 6, block_user: 6, dm_send: 40, comment_delete: 10}}
+  start: "08:00-21:00 local time"
+  chosen:
+    - "reports and blocks in equal parts; every block hits another person"
+    - "'a few hours' = 3 hours, 'short window' = 60 minutes"
+    - "'increasing messages / many deletions' = 20 and 5 at medium, 40 and 10 at high"
+X8:
+  low:    {per: 5.5 h, repeat: 1, counts: {active_ping: 11, session_start: 2, game_score_write: 22, wall_view: 55, reaction_set: 28}}
+  medium: {per: 8 h,   repeat: 4, counts: {active_ping: 16, session_start: 3, game_score_write: 32, wall_view: 80, reaction_set: 40}}
+  high:   {per: 15 h,  repeat: 7, counts: {active_ping: 30, session_start: 5, game_score_write: 60, wall_view: 150, reaction_set: 75}}
+  start: "low 19:30, medium 18:00, high 11:00 local time, so that each use runs into the night"
+  chosen:
+    - "one ping per 30 minutes (schema); per hour 4 scores, 10 wall views and 5 reactions"
+    - "night sign-ins: 2 from the text at low, 3 at medium and 5 at high are my choice"

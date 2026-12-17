@@ -29,7 +29,7 @@ def count(e, name):
     return int((e.frame().type == T[name]).sum())
 
 
-@pytest.mark.parametrize("lst", ["FREEZE.sha256", "EXTERNAL.sha256"])
+@pytest.mark.parametrize("lst", ["FREEZE.sha256", "EXTERNAL.sha256", "EXTERNAL_NUMBERS.sha256"])
 def test_frozen_files_unchanged(lst):
     for line in (ROOT / lst).read_text().splitlines():
         digest, name = line.split(maxsplit=1)
